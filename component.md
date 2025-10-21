@@ -1,0 +1,3 @@
+This is excellent! The reference website, Namthaja (نمذجة), is an environmental consultancy firm accredited by the National Center for Environmental Compliance (NCEC) in Saudi Arabia, specializing in Advanced Environmental Solutions and Numerical Modeling (like air dispersion, climate, and hydrology).
+
+Here is high-quality, modern content crafted for your new website, focusing on innovation, compliance, and sustainability.

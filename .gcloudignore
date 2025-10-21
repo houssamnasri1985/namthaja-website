@@ -1,0 +1,26 @@
+# Include dist directory for deployment
+!dist/
+
+# Exclude other unnecessary files
+node_modules/
+.git/
+.gitignore
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.angular/
+coverage/
+__screenshots__/
+*.launch
+.settings/
+*.sublime-workspace
+.history/
+.sass-cache/
+connect.lock
+libpeerconnection.log
+testem.log
+typings/
+tmp/
+out-tsc/
+bazel-out/

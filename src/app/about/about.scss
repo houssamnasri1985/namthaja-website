@@ -1,0 +1,391 @@
+// About-specific styles
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  
+  .animated-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    
+    .pulse-circle {
+      position: absolute;
+      border-radius: 50%;
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      
+      &:nth-child(1) {
+        top: 5rem;
+        left: 2.5rem;
+        width: 8rem;
+        height: 8rem;
+        background-color: theme('colors.blue.600');
+      }
+      
+      &:nth-child(2) {
+        top: 10rem;
+        right: 5rem;
+        width: 6rem;
+        height: 6rem;
+        background-color: theme('colors.cyan.600');
+        animation-delay: 1s;
+      }
+      
+      &:nth-child(3) {
+        bottom: 5rem;
+        left: 25%;
+        width: 5rem;
+        height: 5rem;
+        background-color: theme('colors.indigo.600');
+        animation-delay: 2s;
+      }
+    }
+  }
+}
+
+// Mission & Vision cards
+.mission-vision-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .card-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .card-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Timeline milestones
+.timeline-milestone {
+  transition: all 0.3s ease-in-out;
+  
+  &:hover {
+    transform: translateX(0.5rem);
+    
+    .milestone-dot {
+      transform: scale(1.2);
+    }
+  }
+  
+  .milestone-dot {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Expertise cards
+.expertise-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+    
+    .expertise-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .expertise-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Award cards
+.award-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    
+    .award-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .award-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Leadership team cards
+.leadership-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .member-image {
+      transform: scale(1.05);
+    }
+    
+    .member-name {
+      color: theme('colors.cyan.600');
+    }
+  }
+  
+  .member-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .member-name {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+// TRANSFORM methodology
+.transform-step {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateX(0.5rem);
+    
+    .step-letter {
+      transform: scale(1.1);
+    }
+  }
+  
+  .step-letter {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Success factors
+.success-factor {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    
+    .factor-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .factor-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Testimonial cards
+.testimonial-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .testimonial-quote {
+      color: theme('colors.blue.600');
+    }
+  }
+  
+  .testimonial-quote {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+// CTA section enhancements
+.about-cta-section {
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 1;
+  }
+  
+  .cta-content {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+// Floating credential badge
+.credential-badge {
+  animation: float 3s ease-in-out infinite;
+}
+
+// Animation keyframes
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Animation classes
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 1s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .about-hero {
+    .animated-bg .pulse-circle {
+      &:nth-child(1) {
+        width: 4rem;
+        height: 4rem;
+        top: 3rem;
+        left: 1rem;
+      }
+      
+      &:nth-child(2) {
+        width: 3rem;
+        height: 3rem;
+        top: 6rem;
+        right: 2rem;
+      }
+      
+      &:nth-child(3) {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 3rem;
+        left: 20%;
+      }
+    }
+  }
+  
+  .mission-vision-card,
+  .expertise-card,
+  .leadership-card,
+  .testimonial-card {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .timeline-milestone,
+  .transform-step {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .credential-badge {
+    animation: none;
+  }
+}
+
+// Accessibility improvements
+@media (prefers-reduced-motion: reduce) {
+  .about-hero .animated-bg .pulse-circle,
+  .mission-vision-card,
+  .expertise-card,
+  .leadership-card,
+  .testimonial-card,
+  .timeline-milestone,
+  .transform-step,
+  .success-factor,
+  .award-card,
+  .credential-badge {
+    animation: none;
+    transition: none;
+  }
+  
+  .about-cta-section::before {
+    animation: none;
+  }
+  
+  .animate-fade-in,
+  .animate-slide-up,
+  .animate-scale-in {
+    animation: none;
+  }
+}
+
+// Focus states for better accessibility
+.btn-primary:focus,
+.btn-secondary:focus {
+  outline: 2px solid theme('colors.blue.500');
+  outline-offset: 2px;
+}
+
+// High contrast mode support
+@media (prefers-contrast: high) {
+  .mission-vision-card,
+  .expertise-card,
+  .leadership-card,
+  .testimonial-card {
+    border: 2px solid theme('colors.gray.300');
+  }
+  
+  .award-card {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+  }
+}

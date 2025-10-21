@@ -1,0 +1,447 @@
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50" [class.rtl]="isRTL">
+  <!-- Animated Background Pattern -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-20 left-10 w-32 h-32 bg-blue-600 rounded-full animate-pulse"></div>
+    <div class="absolute top-40 right-20 w-24 h-24 bg-cyan-600 rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+    <div class="absolute bottom-20 left-1/4 w-20 h-20 bg-indigo-600 rounded-full animate-pulse" style="animation-delay: 2s;"></div>
+  </div>
+
+  <div class="container-custom section-padding py-20 lg:py-32">
+    <div class="text-center max-w-4xl mx-auto">
+      <h1 class="hero-title text-blue-600 mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Environmental Knowledge & Technical Resources</span>
+        <span *ngIf="isRTL">المعرفة البيئية والموارد الفنية</span>
+      </h1>
+      <p class="text-xl text-gray-600 mb-8 leading-relaxed" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Access our library of environmental research, technical guides, and modeling resources. Stay informed about NCEC standards and environmental best practices.</span>
+        <span *ngIf="isRTL">الوصول إلى مكتبتنا من الأبحاث البيئية والأدلة الفنية وموارد النمذجة. ابق على اطلاع بمعايير NCEC وأفضل الممارسات البيئية.</span>
+      </p>
+      
+      <!-- Search Bar -->
+      <div class="max-w-2xl mx-auto mb-12">
+        <div class="relative">
+          <input type="text" 
+                 [placeholder]="isRTL ? 'ابحث في الموارد البيئية والأدلة والدراسات...' : 'Search environmental resources, guides, studies...'" 
+                 class="input-field pl-12 pr-16 py-4 text-lg" 
+                 [dir]="isRTL ? 'rtl' : 'ltr'"
+                 [(ngModel)]="searchTerm"
+                 (input)="filterResources()" />
+          <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+          <button class="absolute right-2 top-1/2 transform -translate-y-1/2 btn-primary px-4 py-2" (click)="filterResources()">
+            <span *ngIf="!isRTL">Search</span>
+            <span *ngIf="isRTL">بحث</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="text-3xl font-bold text-blue-600 mb-2">150+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Technical Resources</span>
+            <span *ngIf="isRTL">الموارد الفنية</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-cyan-600 mb-2">25+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Research Papers</span>
+            <span *ngIf="isRTL">الأوراق البحثية</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-indigo-600 mb-2">50K+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Downloads</span>
+            <span *ngIf="isRTL">التحميلات</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-green-600 mb-2">98%</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Client Rating</span>
+            <span *ngIf="isRTL">تقييم العملاء</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Content Filter Navigation -->
+<section class="section-padding bg-gray-50" [class.rtl]="isRTL">
+  <div class="container-custom">
+    <div class="flex flex-wrap justify-center gap-4 mb-12">
+      <button *ngFor="let category of categories" 
+              class="filter-btn"
+              [class.active]="selectedCategory === category.value"
+              (click)="selectCategory(category.value)">
+        <span *ngIf="!isRTL">{{ category.label }}</span>
+        <span *ngIf="isRTL">{{ category.arabicLabel }}</span>
+      </button>
+    </div>
+
+    <!-- Featured Content -->
+    <div class="mb-16">
+      <h2 class="section-title text-blue-600 mb-8 text-center" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Featured Resources</span>
+        <span *ngIf="isRTL">الموارد المميزة</span>
+      </h2>
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Featured Report -->
+        <div class="card group hover:shadow-modal transition-all duration-300 lg:col-span-2">
+          <div class="flex flex-col lg:flex-row gap-6">
+            <div class="lg:w-1/3">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" 
+                   [attr.alt]="isRTL ? 'نمذجة تشتت الهواء في المملكة العربية السعودية' : 'Air dispersion modeling in Saudi Arabia'" 
+                   class="w-full h-48 lg:h-full object-cover rounded-lg" 
+                   loading="lazy" />
+            </div>
+            <div class="lg:w-2/3">
+              <div class="inline-block bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold mb-4">
+                <span *ngIf="!isRTL">FEATURED REPORT</span>
+                <span *ngIf="isRTL">تقرير مميز</span>
+              </div>
+              <h3 class="text-2xl font-bold text-blue-600 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                <span *ngIf="!isRTL">Air Dispersion Modeling in Saudi Arabia: Best Practices</span>
+                <span *ngIf="isRTL">نمذجة تشتت الهواء في المملكة العربية السعودية: أفضل الممارسات</span>
+              </h3>
+              <p class="text-gray-600 mb-6 leading-relaxed" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                <span *ngIf="!isRTL">Comprehensive guide to air quality modeling methodologies aligned with NCEC requirements and regional climate conditions. Essential for industrial and environmental projects.</span>
+                <span *ngIf="isRTL">دليل شامل لمنهجيات نمذجة جودة الهواء المتوافقة مع متطلبات NCEC والظروف المناخية الإقليمية. ضروري للمشاريع الصناعية والبيئية.</span>
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4 text-sm text-gray-600">
+                  <span class="flex items-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                    <span *ngIf="!isRTL">45 pages</span>
+                    <span *ngIf="isRTL">45 صفحة</span>
+                  </span>
+                  <span class="flex items-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
+                    </svg>
+                    <span *ngIf="!isRTL">2.3K downloads</span>
+                    <span *ngIf="isRTL">2.3 ألف تحميل</span>
+                  </span>
+                </div>
+                <button class="btn-primary" (click)="downloadResource('featured-report')">
+                  <span *ngIf="!isRTL">Download Free</span>
+                  <span *ngIf="isRTL">تحميل مجاني</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Access Tools -->
+        <div class="space-y-6">
+          <div *ngFor="let tool of quickTools" 
+               class="card hover:shadow-card transition-all duration-300"
+               (click)="openTool(tool)">
+            <div class="flex items-center space-x-4" [class.rtl]="isRTL">
+              <div class="w-12 h-12 rounded-lg flex items-center justify-center" [ngClass]="getToolBgClass(tool.type)">
+                <svg class="w-6 h-6" [ngClass]="getToolIconClass(tool.type)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="tool.iconPath"/>
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h4 class="font-semibold text-blue-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                  <span *ngIf="!isRTL">{{ tool.title }}</span>
+                  <span *ngIf="isRTL">{{ tool.arabicTitle }}</span>
+                </h4>
+                <p class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                  <span *ngIf="!isRTL">{{ tool.description }}</span>
+                  <span *ngIf="isRTL">{{ tool.arabicDescription }}</span>
+                </p>
+              </div>
+              <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Industry Insights Section -->
+<section class="section-padding" [class.rtl]="isRTL">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <h2 class="section-title text-blue-600 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Environmental Insights & Analysis</span>
+        <span *ngIf="isRTL">الرؤى والتحليل البيئي</span>
+      </h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Original environmental research and trend analysis backed by data from industry leaders and NCEC standards</span>
+        <span *ngIf="isRTL">أبحاث بيئية أصلية وتحليل الاتجاهات مدعوم ببيانات من قادة الصناعة ومعايير NCEC</span>
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+      <!-- Resource Cards -->
+      <article *ngFor="let resource of visibleResources" 
+               class="card hover:shadow-card transition-all duration-300 resource-item"
+               [attr.data-category]="resource.category">
+        <div class="mb-4">
+          <img [src]="resource.image" 
+               [alt]="resource.title" 
+               class="w-full h-48 object-cover rounded-lg" 
+               loading="lazy" />
+        </div>
+        <div class="text-xs font-semibold mb-2" [ngClass]="getCategoryColorClass(resource.category)">
+          {{ resource.category | uppercase }}
+        </div>
+        <h3 class="text-lg font-bold text-blue-600 mb-3">
+          {{ resource.title }}
+        </h3>
+        <p class="text-gray-600 text-sm mb-4">
+          {{ resource.description }}
+        </p>
+        <div class="flex items-center justify-between text-sm text-gray-600 mb-4">
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+            {{ resource.pages }}
+          </span>
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
+            </svg>
+            {{ resource.downloads }}
+          </span>
+        </div>
+        <button class="btn-secondary w-full" (click)="downloadResource(resource.id)">
+          {{ getActionText(resource.category) }}
+        </button>
+      </article>
+    </div>
+
+    <div class="text-center">
+      <button class="btn-primary" (click)="loadMoreResources()" [disabled]="isLoading">
+        <span *ngIf="!isLoading">
+          <span *ngIf="!isRTL">Load More Resources</span>
+          <span *ngIf="isRTL">تحميل المزيد من الموارد</span>
+        </span>
+        <span *ngIf="isLoading" class="flex items-center justify-center">
+          <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span *ngIf="!isRTL">Loading...</span>
+          <span *ngIf="isRTL">جاري التحميل...</span>
+        </span>
+        <svg *ngIf="!isLoading" class="inline-block w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Thought Leadership Section -->
+<section class="section-padding bg-gradient-to-r from-blue-600 to-blue-800 text-white" [class.rtl]="isRTL">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Environmental Excellence & Recognition</span>
+        <span *ngIf="isRTL">التميز البيئي والاعتراف</span>
+      </h2>
+      <p class="text-xl text-blue-100 max-w-3xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">NCEC accreditation and environmental expertise that establish our authority in the field</span>
+        <span *ngIf="isRTL">اعتماد NCEC والخبرة البيئية التي تؤسس سلطتنا في المجال</span>
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Recognition Card 1: NCEC Accreditation -->
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+        <div class="w-12 h-12 rounded-lg flex items-center justify-center mb-4 bg-blue-500">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">NCEC Full Accreditation</span>
+          <span *ngIf="isRTL">اعتماد NCEC الكامل</span>
+        </h3>
+        <p class="text-blue-200 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Certified by the National Center for Environmental Compliance for all environmental assessment services</span>
+          <span *ngIf="isRTL">معتمد من المركز الوطني للامتثال البيئي لجميع خدمات التقييم البيئي</span>
+        </p>
+        <div class="text-sm text-blue-300">
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span *ngIf="!isRTL">Riyadh, Saudi Arabia</span>
+            <span *ngIf="isRTL">الرياض، المملكة العربية السعودية</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Recognition Card 2: Environmental Excellence -->
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+        <div class="w-12 h-12 rounded-lg flex items-center justify-center mb-4 bg-green-500">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Environmental Excellence Award</span>
+          <span *ngIf="isRTL">جائزة التميز البيئي</span>
+        </h3>
+        <p class="text-blue-200 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Recognized for outstanding environmental modeling and compliance achievements</span>
+          <span *ngIf="isRTL">معترف به للتميز في النمذجة البيئية والإنجازات الامتثالية</span>
+        </p>
+        <div class="text-sm text-blue-300">
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span *ngIf="!isRTL">Saudi Environmental Society</span>
+            <span *ngIf="isRTL">الجمعية السعودية للبيئة</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Recognition Card 3: Vision 2030 Partner -->
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+        <div class="w-12 h-12 rounded-lg flex items-center justify-center mb-4 bg-cyan-500">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Vision 2030 Environmental Partner</span>
+          <span *ngIf="isRTL">شريك بيئي لرؤية 2030</span>
+        </h3>
+        <p class="text-blue-200 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Contributing to sustainable development and environmental goals of Vision 2030</span>
+          <span *ngIf="isRTL">المساهمة في التنمية المستدامة والأهداف البيئية لرؤية 2030</span>
+        </p>
+        <div class="text-sm text-blue-300">
+          <span class="flex items-center">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span *ngIf="!isRTL">Ministry of Environment</span>
+            <span *ngIf="isRTL">وزارة البيئة</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter Signup -->
+<section class="section-padding bg-gray-50" [class.rtl]="isRTL">
+  <div class="container-custom">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="section-title text-blue-600 mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Stay Ahead of Environmental Trends</span>
+        <span *ngIf="isRTL">ابق متقدماً على الاتجاهات البيئية</span>
+      </h2>
+      <p class="text-xl text-gray-600 mb-8" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Get exclusive environmental insights, early access to new resources, and NCEC updates delivered to your inbox</span>
+        <span *ngIf="isRTL">احصل على رؤى بيئية حصرية ووصول مبكر للموارد الجديدة وتحديثات NCEC في صندوق الوارد الخاص بك</span>
+      </p>
+      
+      <div class="max-w-2xl mx-auto">
+        <form class="flex flex-col sm:flex-row gap-4" (ngSubmit)="subscribeNewsletter($event)">
+          <input type="email" 
+                 [placeholder]="isRTL ? 'أدخل عنوان بريدك الإلكتروني' : 'Enter your email address'" 
+                 class="input-field flex-1" 
+                 [dir]="isRTL ? 'rtl' : 'ltr'"
+                 [(ngModel)]="emailAddress"
+                 name="email"
+                 required />
+          <button type="submit" class="btn-primary whitespace-nowrap">
+            <span *ngIf="!isRTL">Subscribe Now</span>
+            <span *ngIf="isRTL">اشترك الآن</span>
+          </button>
+        </form>
+        <p class="text-sm text-gray-600 mt-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          <span *ngIf="!isRTL">Join 5,000+ environmental professionals. Unsubscribe anytime.</span>
+          <span *ngIf="isRTL">انضم إلى 5,000+ محترف بيئي. إلغاء الاشتراك في أي وقت.</span>
+        </p>
+      </div>
+
+      <!-- Trust Indicators -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12 pt-8 border-t border-gray-200">
+        <div class="text-center">
+          <div class="text-2xl font-bold text-blue-600 mb-1">5K+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Subscribers</span>
+            <span *ngIf="isRTL">المشتركين</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-cyan-600 mb-1">
+            <span *ngIf="!isRTL">Weekly</span>
+            <span *ngIf="isRTL">أسبوعي</span>
+          </div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Insights</span>
+            <span *ngIf="isRTL">الرؤى</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-indigo-600 mb-1">95%</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Open Rate</span>
+            <span *ngIf="isRTL">معدل الفتح</span>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-green-600 mb-1">
+            <span *ngIf="!isRTL">Zero</span>
+            <span *ngIf="isRTL">صفر</span>
+          </div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            <span *ngIf="!isRTL">Spam</span>
+            <span *ngIf="isRTL">الرسائل غير المرغوب فيها</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section-padding bg-gradient-to-br from-cyan-600 to-cyan-700 text-white" [class.rtl]="isRTL">
+  <div class="container-custom text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+      <span *ngIf="!isRTL">Ready to Start Your Environmental Assessment?</span>
+      <span *ngIf="isRTL">هل أنت مستعد لبدء تقييمك البيئي؟</span>
+    </h2>
+    <p class="text-xl text-cyan-100 mb-8 max-w-2xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+      <span *ngIf="!isRTL">Access our complete environmental resource library and get personalized recommendations for your project's compliance needs.</span>
+      <span *ngIf="isRTL">الوصول إلى مكتبة الموارد البيئية الكاملة واحصل على توصيات مخصصة لاحتياجات امتثال مشروعك.</span>
+    </p>
+    
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a routerLink="/contact" class="bg-white text-cyan-600 px-8 py-4 rounded-lg font-semibold hover:bg-cyan-50 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Schedule Free Consultation</span>
+        <span *ngIf="isRTL">جدولة استشارة مجانية</span>
+      </a>
+      <a routerLink="/services" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-cyan-600 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        <span *ngIf="!isRTL">Explore Our Services</span>
+        <span *ngIf="isRTL">استكشف خدماتنا</span>
+      </a>
+    </div>
+  </div>
+</section>

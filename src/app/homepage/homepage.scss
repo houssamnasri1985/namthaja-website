@@ -1,0 +1,379 @@
+// Homepage-specific styles
+.homepage-hero {
+  position: relative;
+  overflow: hidden;
+  
+  .animated-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    
+    .pulse-circle {
+      position: absolute;
+      border-radius: 50%;
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      
+      &:nth-child(1) {
+        top: 5rem;
+        left: 2.5rem;
+        width: 8rem;
+        height: 8rem;
+        background-color: theme('colors.blue.600');
+      }
+      
+      &:nth-child(2) {
+        top: 10rem;
+        right: 5rem;
+        width: 6rem;
+        height: 6rem;
+        background-color: theme('colors.cyan.600');
+        animation-delay: 1s;
+      }
+      
+      &:nth-child(3) {
+        bottom: 5rem;
+        left: 25%;
+        width: 5rem;
+        height: 5rem;
+        background-color: theme('colors.indigo.600');
+        animation-delay: 2s;
+      }
+      
+      &:nth-child(4) {
+        bottom: 10rem;
+        right: 33.333333%;
+        width: 4rem;
+        height: 4rem;
+        background-color: theme('colors.blue.600');
+        animation-delay: 0.5s;
+      }
+    }
+  }
+}
+
+// Success metrics ticker
+.success-metrics {
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  
+  .metric-item {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+// Service cards
+.service-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  
+  &:hover {
+    transform: scale(1.05);
+    
+    .service-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .service-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .service-highlight {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(1rem);
+    opacity: 0;
+  }
+  
+  &:hover .service-highlight {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+// Differentiator cards
+.differentiator-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .differentiator-image {
+      transform: scale(1.05);
+    }
+  }
+  
+  .differentiator-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .expandable-content {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+  
+  &:hover .expandable-content {
+    max-height: 24rem;
+    opacity: 1;
+  }
+}
+
+// Case study section
+.case-study-section {
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 1;
+  }
+  
+  .case-study-content {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+// Case study metrics
+.case-study-metric {
+  transition: all 0.3s ease-in-out;
+  
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+// Achievement badge
+.achievement-badge {
+  animation: float 3s ease-in-out infinite;
+}
+
+// Insight cards
+.insight-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    
+    .insight-image {
+      transform: scale(1.05);
+    }
+  }
+  
+  .insight-image {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+// CTA section enhancements
+.homepage-cta-section {
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 1;
+  }
+  
+  .cta-content {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+// Animation keyframes
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Animation classes
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 1s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .homepage-hero {
+    .animated-bg .pulse-circle {
+      &:nth-child(1) {
+        width: 4rem;
+        height: 4rem;
+        top: 3rem;
+        left: 1rem;
+      }
+      
+      &:nth-child(2) {
+        width: 3rem;
+        height: 3rem;
+        top: 6rem;
+        right: 2rem;
+      }
+      
+      &:nth-child(3) {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 3rem;
+        left: 20%;
+      }
+      
+      &:nth-child(4) {
+        width: 2rem;
+        height: 2rem;
+        bottom: 6rem;
+        right: 30%;
+      }
+    }
+  }
+  
+  .service-card,
+  .differentiator-card,
+  .insight-card {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .case-study-metric {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .achievement-badge {
+    animation: none;
+  }
+}
+
+// Accessibility improvements
+@media (prefers-reduced-motion: reduce) {
+  .homepage-hero .animated-bg .pulse-circle,
+  .service-card,
+  .differentiator-card,
+  .insight-card,
+  .case-study-metric,
+  .achievement-badge {
+    animation: none;
+    transition: none;
+  }
+  
+  .case-study-section::before,
+  .homepage-cta-section::before {
+    animation: none;
+  }
+  
+  .animate-fade-in,
+  .animate-slide-up,
+  .animate-scale-in {
+    animation: none;
+  }
+}
+
+// Focus states for better accessibility
+.btn-primary:focus,
+.btn-secondary:focus {
+  outline: 2px solid theme('colors.blue.500');
+  outline-offset: 2px;
+}
+
+// High contrast mode support
+@media (prefers-contrast: high) {
+  .service-card,
+  .differentiator-card,
+  .insight-card {
+    border: 2px solid theme('colors.gray.300');
+  }
+  
+  .success-metrics {
+    border: 2px solid theme('colors.gray.400');
+  }
+}

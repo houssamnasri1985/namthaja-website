@@ -1,0 +1,534 @@
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-secondary-50">
+    <!-- Animated Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-20 left-10 w-32 h-32 bg-primary rounded-full animate-pulse"></div>
+        <div class="absolute top-40 right-20 w-24 h-24 bg-secondary rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+        <div class="absolute bottom-20 left-1/4 w-20 h-20 bg-accent rounded-full animate-pulse" style="animation-delay: 2s;"></div>
+    </div>
+
+    <div class="container-custom section-padding py-20">
+        <div class="text-center max-w-4xl mx-auto">
+            <h1 class="hero-title text-primary mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                {{ 'services.hero.title' | translate }}
+                <span class="text-gradient">{{ 'services.hero.titleHighlight' | translate }}</span>
+            </h1>
+            <p class="text-xl text-text-secondary mb-8 leading-relaxed" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                {{ 'services.hero.subtitle' | translate }}
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Capability Matching Tool -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-primary mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.title' | translate }}</h2>
+                <p class="text-lg text-text-secondary" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.subtitle' | translate }}</p>
+            </div>
+
+            <div class="card bg-gradient-to-r from-primary-50 to-secondary-50 border-2 border-primary-200">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Industry Selection -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.industry.label' | translate }}</label>
+                        <select class="input-field" id="industry-select">
+                            <option value>{{ 'services.capabilityMatching.industry.placeholder' | translate }}</option>
+                            <option value="agriculture">{{ 'services.capabilityMatching.industry.options.agriculture' | translate }}</option>
+                            <option value="renewable">{{ 'services.capabilityMatching.industry.options.renewable' | translate }}</option>
+                            <option value="waste">{{ 'services.capabilityMatching.industry.options.waste' | translate }}</option>
+                            <option value="water">{{ 'services.capabilityMatching.industry.options.water' | translate }}</option>
+                            <option value="conservation">{{ 'services.capabilityMatching.industry.options.conservation' | translate }}</option>
+                            <option value="construction">{{ 'services.capabilityMatching.industry.options.construction' | translate }}</option>
+                        </select>
+                    </div>
+
+                    <!-- Challenge Type -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.challenge.label' | translate }}</label>
+                        <select class="input-field" id="challenge-select">
+                            <option value>{{ 'services.capabilityMatching.challenge.placeholder' | translate }}</option>
+                            <option value="carbon">{{ 'services.capabilityMatching.challenge.options.carbon' | translate }}</option>
+                            <option value="efficiency">{{ 'services.capabilityMatching.challenge.options.efficiency' | translate }}</option>
+                            <option value="sustainability">{{ 'services.capabilityMatching.challenge.options.sustainability' | translate }}</option>
+                            <option value="pollution">{{ 'services.capabilityMatching.challenge.options.pollution' | translate }}</option>
+                            <option value="conservation">{{ 'services.capabilityMatching.challenge.options.conservation' | translate }}</option>
+                            <option value="innovation">{{ 'services.capabilityMatching.challenge.options.innovation' | translate }}</option>
+                        </select>
+                    </div>
+
+                    <!-- Desired Outcome -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.outcome.label' | translate }}</label>
+                        <select class="input-field" id="outcome-select">
+                            <option value>{{ 'services.capabilityMatching.outcome.placeholder' | translate }}</option>
+                            <option value="impact">{{ 'services.capabilityMatching.outcome.options.impact' | translate }}</option>
+                            <option value="costs">{{ 'services.capabilityMatching.outcome.options.costs' | translate }}</option>
+                            <option value="efficiency">{{ 'services.capabilityMatching.outcome.options.efficiency' | translate }}</option>
+                            <option value="compliance">{{ 'services.capabilityMatching.outcome.options.compliance' | translate }}</option>
+                            <option value="reputation">{{ 'services.capabilityMatching.outcome.options.reputation' | translate }}</option>
+                            <option value="sustainability">{{ 'services.capabilityMatching.outcome.options.sustainability' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <button class="btn-primary" id="find-solutions-btn" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                        {{ 'services.capabilityMatching.findSolutions' | translate }}
+                        <svg class="inline-block w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Recommendation Results -->
+                <div class="mt-8 hidden" id="recommendations">
+                    <div class="bg-white rounded-lg p-6 border border-border">
+                        <h3 class="text-lg font-semibold text-primary mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.capabilityMatching.recommendations.title' | translate }}</h3>
+                        <div class="space-y-4" id="recommendation-list">
+                            <!-- Dynamic recommendations will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Universes -->
+<section class="section-padding bg-surface">
+    <div class="container-custom">
+        <div class="text-center mb-16">
+            <h2 class="section-title text-primary mb-4" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.serviceUniverses.title' | translate }}</h2>
+            <p class="text-xl text-text-secondary max-w-3xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                {{ 'services.serviceUniverses.subtitle' | translate }}
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Environmental Strategy Consulting Universe -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-primary-50 to-primary-100 border-primary-200" id="strategic-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">Environmental Strategy Consulting</h3>
+                    <p class="text-text-secondary mb-6">
+                        Comprehensive environmental strategic planning and sustainability consulting to align your vision with green market opportunities.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Environmental Strategy Development</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Sustainability Analysis & Positioning</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Environmental Risk Assessment</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Green Transformation Strategy</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-primary-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">3-6 Months</div>
+                                    <div class="text-xs text-text-secondary">Typical Timeline</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">40-60%</div>
+                                    <div class="text-xs text-text-secondary">Environmental Impact</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"Their environmental strategic insights transformed our entire sustainability approach, resulting in 45% carbon reduction in 8 months."</p>
+                                <cite class="text-xs text-primary font-semibold">- Sustainable Agriculture CEO</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Environmental Implementation Solutions Universe -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-secondary-50 to-secondary-100 border-secondary-200" id="implementation-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">Environmental Implementation Solutions</h3>
+                    <p class="text-text-secondary mb-6">
+                        End-to-end environmental implementation services that turn green strategic plans into operational reality with measurable sustainability results.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Green Technology Implementation</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Environmental Process Redesign</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Sustainability Change Management</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Green Training & Development</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-secondary-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">2-8 Months</div>
+                                    <div class="text-xs text-text-secondary">Typical Timeline</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">30-50%</div>
+                                    <div class="text-xs text-text-secondary">Pollution Reduction</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"Seamless green implementation with 95% employee adoption rate and 35% environmental cost reduction achieved."</p>
+                                <cite class="text-xs text-primary font-semibold">- Renewable Energy CTO</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Environmental Optimization & Growth Universe -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-accent-50 to-accent-100 border-accent-200" id="optimization-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-accent rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">Environmental Optimization & Growth</h3>
+                    <p class="text-text-secondary mb-6">
+                        Continuous environmental improvement and sustainable growth acceleration services that maximize green performance and unlock new eco-opportunities.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Environmental Performance Analytics</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Sustainability Growth Execution</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Environmental Excellence</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">Green Innovation Management</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-accent-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">Ongoing</div>
+                                    <div class="text-xs text-text-secondary">Continuous Process</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">50-80%</div>
+                                    <div class="text-xs text-text-secondary">Sustainability Improvement</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"Continuous environmental optimization delivered 60% efficiency improvement and sustained green growth trajectory."</p>
+                                <cite class="text-xs text-primary font-semibold">- Environmental Director</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive ROI Calculator -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-primary mb-4">Environmental Impact Calculator</h2>
+                <p class="text-lg text-text-secondary">See the potential environmental impact of our services on your sustainability metrics</p>
+            </div>
+
+            <div class="card bg-gradient-to-r from-primary-50 to-secondary-50">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Input Section -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-primary mb-6">Current Environmental Metrics</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">Annual Energy Consumption (kWh)</label>
+                                <input type="number" class="input-field" id="current-revenue" placeholder="1000000" value="1000000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">Environmental Operating Costs ($)</label>
+                                <input type="number" class="input-field" id="current-costs" placeholder="600000" value="600000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">Green Project Investment ($)</label>
+                                <input type="number" class="input-field" id="investment" placeholder="100000" value="100000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">Expected Environmental Improvement (%)</label>
+                                <select class="input-field" id="improvement-rate">
+                                    <option value="15">Conservative (15%)</option>
+                                    <option value="25" selected>Moderate (25%)</option>
+                                    <option value="40">Aggressive (40%)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn-primary w-full mt-6" id="calculate-roi">Calculate Environmental Impact</button>
+                    </div>
+
+                    <!-- Results Section -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-primary mb-6">Projected Environmental Results</h3>
+                        <div class="space-y-6" id="roi-results">
+                            <div class="bg-white rounded-lg p-4 border border-border">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-success mb-2" id="roi-percentage">250%</div>
+                                    <div class="text-sm text-text-secondary">Environmental Impact Improvement</div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                    <div class="text-xl font-bold text-primary mb-1" id="revenue-increase">250K</div>
+                                    <div class="text-xs text-text-secondary">Energy Savings (kWh)</div>
+                                </div>
+                                <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                    <div class="text-xl font-bold text-secondary mb-1" id="cost-savings">$150K</div>
+                                    <div class="text-xs text-text-secondary">Environmental Cost Savings</div>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                <div class="text-xl font-bold text-accent mb-1" id="payback-period">4.8 Months</div>
+                                <div class="text-xs text-text-secondary">Green Payback Period</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Comparison Matrix -->
+<section class="section-padding bg-surface">
+    <div class="container-custom">
+        <div class="text-center mb-12">
+            <h2 class="section-title text-primary mb-4">Environmental Service Comparison Matrix</h2>
+            <p class="text-lg text-text-secondary">Compare our environmental service offerings to find the perfect combination for your sustainability needs</p>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="w-full bg-white rounded-xl shadow-card">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th class="px-6 py-4 text-left font-semibold">Service Area</th>
+                        <th class="px-6 py-4 text-center font-semibold">Timeline</th>
+                        <th class="px-6 py-4 text-center font-semibold">Investment Level</th>
+                        <th class="px-6 py-4 text-center font-semibold">Environmental Impact</th>
+                        <th class="px-6 py-4 text-center font-semibold">Best For</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-border">
+                    <tr class="hover:bg-primary-50 transition-fast">
+                        <td class="px-6 py-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                <span class="font-semibold text-primary">Environmental Strategy Consulting</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 text-center text-text-secondary">3-6 Months</td>
+                        <td class="px-6 py-4 text-center">
+                            <span class="px-3 py-1 bg-accent-100 text-accent-700 rounded-full text-sm">Medium</span>
+                        </td>
+                        <td class="px-6 py-4 text-center text-success font-semibold">40-60%</td>
+                        <td class="px-6 py-4 text-center text-text-secondary">Sustainability Planning</td>
+                    </tr>
+                    <tr class="hover:bg-secondary-50 transition-fast">
+                        <td class="px-6 py-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-secondary rounded-full"></div>
+                                <span class="font-semibold text-primary">Environmental Implementation</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 text-center text-text-secondary">2-8 Months</td>
+                        <td class="px-6 py-4 text-center">
+                            <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-sm">High</span>
+                        </td>
+                        <td class="px-6 py-4 text-center text-success font-semibold">30-50%</td>
+                        <td class="px-6 py-4 text-center text-text-secondary">Green System Overhauls</td>
+                    </tr>
+                    <tr class="hover:bg-accent-50 transition-fast">
+                        <td class="px-6 py-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-accent rounded-full"></div>
+                                <span class="font-semibold text-primary">Environmental Optimization</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 text-center text-text-secondary">Ongoing</td>
+                        <td class="px-6 py-4 text-center">
+                            <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">Low</span>
+                        </td>
+                        <td class="px-6 py-4 text-center text-success font-semibold">50-80%</td>
+                        <td class="px-6 py-4 text-center text-text-secondary">Continuous Green Improvement</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- Process Visualization -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="text-center mb-12">
+            <h2 class="section-title text-primary mb-4">Our Proven Environmental Methodology</h2>
+            <p class="text-lg text-text-secondary">A systematic approach that ensures consistent environmental results across all sustainability engagements</p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-8">
+            <!-- Step 1 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">1</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">Environmental Discovery</h3>
+                <p class="text-sm text-text-secondary">Comprehensive analysis of current environmental state and sustainability objectives</p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="hidden md:flex items-center justify-center">
+                <svg class="w-8 h-8 text-primary-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">2</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">Green Strategy</h3>
+                <p class="text-sm text-text-secondary">Custom environmental solution design and sustainability roadmap development</p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="hidden md:flex items-center justify-center">
+                <svg class="w-8 h-8 text-primary-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">3</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">Green Execute</h3>
+                <p class="text-sm text-text-secondary">Environmental implementation with continuous monitoring and adjustment</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mt-12">
+            <!-- Step 4 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-success rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">4</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">Environmental Optimize</h3>
+                <p class="text-sm text-text-secondary">Environmental performance measurement and continuous sustainability improvement</p>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-primary-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">5</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">Sustainable Scale</h3>
+                <p class="text-sm text-text-secondary">Green growth acceleration and sustainable expansion planning</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Floating Consultation Widget -->
+<div class="fixed bottom-6 right-6 z-40" id="consultation-widget">
+    <div class="bg-primary text-white rounded-lg p-4 shadow-modal max-w-sm">
+        <div class="flex items-start space-x-3">
+            <div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+            </div>
+            <div class="flex-1">
+                <p class="text-sm mb-3" id="widget-message" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'services.consultationWidget.message' | translate }}</p>
+                <div class="flex space-x-2">
+                    <a href="/contact-us" class="bg-secondary text-white px-3 py-1 rounded text-xs font-semibold hover:bg-secondary-700 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                        {{ 'services.consultationWidget.getStarted' | translate }}
+                    </a>
+                    <button class="text-primary-200 hover:text-white text-xs" id="close-widget" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                        {{ 'services.consultationWidget.dismiss' | translate }}
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CTA Section -->
+<section class="section-padding bg-gradient-to-br from-secondary to-secondary-700 text-white">
+    <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-headline font-bold mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            {{ 'services.cta.title' | translate }}
+        </h2>
+        <p class="text-xl text-secondary-100 mb-8 max-w-2xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+            {{ 'services.cta.subtitle' | translate }}
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a routerLink="/contact-us" class="bg-white text-secondary px-8 py-4 rounded-lg font-semibold hover:bg-secondary-50 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                {{ 'services.cta.scheduleConsultation' | translate }}
+            </a>
+            <a routerLink="/portfolio" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-secondary transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+                {{ 'services.cta.viewSuccessStories' | translate }}
+            </a>
+        </div>
+    </div>
+</section>

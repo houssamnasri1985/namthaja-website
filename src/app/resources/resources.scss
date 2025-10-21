@@ -1,0 +1,380 @@
+// Resources-specific styles
+.resources-hero {
+  position: relative;
+  overflow: hidden;
+  
+  .animated-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    
+    .pulse-circle {
+      position: absolute;
+      border-radius: 50%;
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      
+      &:nth-child(1) {
+        top: 5rem;
+        left: 2.5rem;
+        width: 8rem;
+        height: 8rem;
+        background-color: theme('colors.blue.600');
+      }
+      
+      &:nth-child(2) {
+        top: 10rem;
+        right: 5rem;
+        width: 6rem;
+        height: 6rem;
+        background-color: theme('colors.cyan.600');
+        animation-delay: 1s;
+      }
+      
+      &:nth-child(3) {
+        bottom: 5rem;
+        left: 25%;
+        width: 5rem;
+        height: 5rem;
+        background-color: theme('colors.indigo.600');
+        animation-delay: 2s;
+      }
+    }
+  }
+}
+
+// Search bar enhancements
+.search-container {
+  position: relative;
+  
+  .search-input {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    &:focus {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1);
+    }
+  }
+  
+  .search-button {
+    transition: all 0.2s ease-in-out;
+    
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+// Filter buttons
+.filter-btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: white;
+  color: theme('colors.gray.600');
+  border: 1px solid theme('colors.gray.200');
+  
+  &:hover {
+    background: theme('colors.blue.50');
+    color: theme('colors.blue.600');
+    border-color: theme('colors.blue.600');
+    transform: translateY(-1px);
+  }
+  
+  &.active {
+    background: theme('colors.blue.600');
+    color: white;
+    border-color: theme('colors.blue.600');
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  }
+}
+
+// Featured resources
+.featured-resource {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .featured-image {
+      transform: scale(1.05);
+    }
+  }
+  
+  .featured-image {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+// Quick tools
+.quick-tool {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    
+    .tool-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .tool-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Resource cards
+.resource-item {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+    
+    .resource-image {
+      transform: scale(1.05);
+    }
+    
+    .resource-category {
+      transform: scale(1.1);
+    }
+  }
+  
+  .resource-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .resource-category {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Recognition cards
+.recognition-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    
+    .recognition-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .recognition-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Newsletter section
+.newsletter-section {
+  .newsletter-form {
+    .newsletter-input {
+      transition: all 0.3s ease-in-out;
+      
+      &:focus {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1);
+      }
+    }
+    
+    .newsletter-button {
+      transition: all 0.2s ease-in-out;
+      
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+  
+  .trust-indicators {
+    .trust-stat {
+      transition: all 0.3s ease-in-out;
+      
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+// CTA section enhancements
+.resources-cta-section {
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 1;
+  }
+  
+  .cta-content {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+// Loading states
+.loading-state {
+  opacity: 0.6;
+  pointer-events: none;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 2rem;
+    height: 2rem;
+    margin: -1rem 0 0 -1rem;
+    border: 2px solid theme('colors.blue.200');
+    border-top: 2px solid theme('colors.blue.600');
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+}
+
+// Animation keyframes
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Animation classes
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .resources-hero {
+    .animated-bg .pulse-circle {
+      &:nth-child(1) {
+        width: 4rem;
+        height: 4rem;
+        top: 3rem;
+        left: 1rem;
+      }
+      
+      &:nth-child(2) {
+        width: 3rem;
+        height: 3rem;
+        top: 6rem;
+        right: 2rem;
+      }
+      
+      &:nth-child(3) {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 3rem;
+        left: 20%;
+      }
+    }
+  }
+  
+  .featured-resource {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .resource-item {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .quick-tool {
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+// Accessibility improvements
+@media (prefers-reduced-motion: reduce) {
+  .resources-hero .animated-bg .pulse-circle,
+  .featured-resource,
+  .resource-item,
+  .quick-tool,
+  .recognition-card,
+  .trust-stat {
+    animation: none;
+    transition: none;
+  }
+  
+  .resources-cta-section::before {
+    animation: none;
+  }
+  
+  .animate-fade-in {
+    animation: none;
+  }
+}
+
+// Focus states for better accessibility
+.filter-btn:focus,
+.btn-primary:focus,
+.btn-secondary:focus,
+.search-input:focus,
+.newsletter-input:focus {
+  outline: 2px solid theme('colors.blue.500');
+  outline-offset: 2px;
+}
+
+// High contrast mode support
+@media (prefers-contrast: high) {
+  .featured-resource,
+  .resource-item,
+  .quick-tool {
+    border: 2px solid theme('colors.gray.300');
+  }
+  
+  .recognition-card {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+  }
+  
+  .filter-btn {
+    border: 2px solid theme('colors.gray.400');
+  }
+}

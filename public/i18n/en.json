@@ -1,0 +1,848 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "viewMore": "View More",
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "aboutUs": "About Us",
+    "ourServices": "Our Services",
+    "portfolio": "Portfolio",
+    "resources": "Resources",
+    "culture": "Culture",
+    "recentSuccess": "Recent Success"
+  },
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "culture": "Culture",
+    "resources": "Resources",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language",
+    "english": "English",
+    "arabic": "العربية",
+    "currentLanguage": "العربية"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Advanced Environmental Solutions Through",
+      "titleHighlight": "Scientific Numerical Modeling",
+      "subtitle": "NCEC-accredited environmental consultancy firm specializing in numerical modeling for air dispersion, climate analysis, and hydrological assessments. Transforming environmental challenges into sustainable solutions.",
+      "ctaPrimary": "Start Your Environmental Assessment",
+      "ctaSecondary": "Explore Our Capabilities",
+      "metrics": {
+        "projects": "Projects Completed",
+        "satisfaction": "NCEC Accredited",
+        "value": "Environmental Compliance Rate"
+      }
+    },
+    "services": {
+      "title": "Our Environmental Expertise",
+      "subtitle": "Advanced numerical modeling and environmental solutions for regulatory compliance and sustainability",
+      "strategy": {
+        "title": "Air Dispersion Modeling",
+        "description": "Advanced computational models to predict air pollutant dispersion patterns and assess air quality impacts.",
+        "success": "Achieved 100% compliance with NCEC air quality standards",
+        "metric": "Accuracy: 95%+"
+      },
+      "implementation": {
+        "title": "Climate & Hydrology Analysis",
+        "description": "Comprehensive climate modeling and hydrological assessments for sustainable water resource management.",
+        "success": "Optimized water management reducing consumption by 40%",
+        "metric": "Water Savings: 40%"
+      },
+      "optimization": {
+        "title": "Environmental Compliance",
+        "description": "Full regulatory compliance support with NCEC standards through detailed environmental impact assessments.",
+        "success": "100% project approval rate with environmental authorities",
+        "metric": "Compliance: 100%"
+      }
+    },
+    "whyChooseUs": {
+      "title": "Why Organizations Trust Namthaja",
+      "subtitle": "Three key advantages that distinguish us in environmental consultancy and numerical modeling",
+      "methodology": {
+        "title": "NCEC Accreditation",
+        "description": "Fully accredited by the National Center for Environmental Compliance, ensuring the highest standards of environmental assessment and compliance.",
+        "features": [
+          "NCEC certified methodologies",
+          "Regulatory compliance expertise",
+          "Industry-leading accuracy"
+        ],
+        "testimonial": "Their NCEC-accredited approach ensured our project met all environmental standards on first submission.",
+        "author": "Industrial Project Director"
+      },
+      "innovation": {
+        "title": "Advanced Numerical Modeling",
+        "description": "State-of-the-art computational models for air dispersion, climate analysis, and hydrological studies with proven accuracy.",
+        "features": [
+          "CFD-based air dispersion models",
+          "Climate change impact assessments",
+          "Advanced hydrological modeling"
+        ],
+        "testimonial": "Their numerical modeling provided precise predictions that were validated by actual measurements.",
+        "author": "Environmental Manager, Energy Sector"
+      },
+      "partnership": {
+        "title": "Comprehensive Support",
+        "description": "From initial assessment through regulatory approval and ongoing monitoring, we guide you through every step.",
+        "features": [
+          "Full regulatory compliance support",
+          "Expert testimony and documentation",
+          "Long-term environmental monitoring"
+        ],
+        "testimonial": "Namthaja's comprehensive support made the complex NCEC approval process smooth and efficient.",
+        "author": "Development Director"
+      }
+    },
+    "caseStudy": {
+      "badge": "Featured Project",
+      "title": "Industrial Complex Air Quality Assessment - Riyadh",
+      "description": "A major industrial development required comprehensive air dispersion modeling to meet NCEC standards. Our numerical modeling predicted pollutant dispersion patterns with 97% accuracy, ensuring first-time approval.",
+      "metrics": {
+        "roi": "Model Accuracy",
+        "cost": "Compliance Timeline",
+        "timeline": "Project Duration",
+        "adoption": "NCEC Approval"
+      },
+      "cta": "Read Full Case Study"
+    },
+    "insights": {
+      "title": "Environmental Insights & Research",
+      "subtitle": "Stay informed with our latest environmental research, regulatory updates, and technical insights",
+      "ai": {
+        "badge": "TECHNICAL REPORT",
+        "title": "Air Dispersion Modeling in Saudi Arabia: Best Practices",
+        "description": "Comprehensive guide to air quality modeling methodologies aligned with NCEC requirements and regional climate conditions.",
+        "action": "Download Report"
+      },
+      "digital": {
+        "badge": "REGULATORY UPDATE",
+        "title": "NCEC Environmental Standards 2025: Complete Guide",
+        "description": "Navigate the latest NCEC environmental compliance requirements for industrial and commercial projects.",
+        "action": "Access Guide"
+      },
+      "performance": {
+        "badge": "RESEARCH PAPER",
+        "title": "Hydrological Modeling for Water Resource Management in Arid Regions",
+        "description": "Advanced techniques for sustainable water management in challenging climate conditions.",
+        "action": "Read Paper"
+      },
+      "cta": "Explore All Resources"
+    },
+    "cta": {
+      "title": "Ready to Start Your Environmental Assessment?",
+      "subtitle": "Join leading organizations that trust Namthaja for NCEC-compliant environmental solutions.",
+      "primary": "Schedule Free Consultation",
+      "secondary": "Explore Our Services"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Environmental Excellence Through",
+      "titleHighlight": "Scientific Innovation",
+      "subtitle": "Namthaja (نمذجة) is an NCEC-accredited environmental consultancy firm specializing in advanced numerical modeling for air dispersion, climate analysis, and hydrological assessments across Saudi Arabia.",
+      "metrics": {
+        "experience": "Years Experience",
+        "projects": "Environmental Projects",
+        "retention": "NCEC Accredited"
+      },
+      "ctaPrimary": "Meet Our Experts",
+      "ctaSecondary": "View Our Projects"
+    },
+    "mission": {
+      "title": "Our Mission & Vision",
+      "subtitle": "Advancing environmental protection through scientific excellence and regulatory compliance",
+      "mission": {
+        "title": "Our Mission",
+        "description": "To provide the highest quality environmental consultancy services through advanced numerical modeling and scientific analysis. We help organizations achieve environmental compliance while promoting sustainable development across Saudi Arabia."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "description": "To be the leading environmental consultancy firm in the region, recognized for our scientific excellence, NCEC accreditation, and commitment to environmental protection. We envision a future where every development project achieves environmental sustainability through advanced modeling and assessment."
+      }
+    },
+    "story": {
+      "title": "Our Journey to NCEC Accreditation",
+      "description1": "Namthaja was founded by a team of environmental scientists and engineers who recognized the need for advanced numerical modeling expertise in Saudi Arabia's growing industrial and development sectors. Our commitment to scientific excellence led us to seek and achieve full accreditation from the National Center for Environmental Compliance (NCEC).",
+      "description2": "Starting with a specialized focus on air dispersion modeling, we have expanded our expertise to include comprehensive climate analysis and hydrological assessments. Our first major project, an industrial complex air quality assessment, achieved 97% model accuracy and set new standards for environmental compliance in the region."
+    },
+    "expertise": {
+      "title": "Our Environmental Expertise",
+      "subtitle": "Advanced scientific capabilities and NCEC-accredited methodologies for environmental excellence",
+      "experience": {
+        "title": "Environmental Modeling",
+        "description": "Specialized expertise in air dispersion, climate analysis, and hydrological modeling using advanced CFD techniques.",
+        "metric": "97%+ Model Accuracy"
+      },
+      "certifications": {
+        "title": "NCEC Accreditation",
+        "description": "Fully accredited by the National Center for Environmental Compliance for all environmental assessment services.",
+        "metric": "100% Compliance Rate"
+      },
+      "team": {
+        "title": "Scientific Team",
+        "description": "Environmental scientists, engineers, and modelers with advanced degrees and specialized expertise.",
+        "metric": "PhD-level Expertise"
+      },
+      "areas": {
+        "title": "Core Service Areas",
+        "strategic": {
+          "title": "Air Dispersion Modeling",
+          "description": "CFD-based air quality assessments, pollutant dispersion analysis, emission impact studies"
+        },
+        "digital": {
+          "title": "Climate Analysis",
+          "description": "Climate change impact assessments, microclimate studies, climate risk analysis"
+        },
+        "operational": {
+          "title": "Hydrological Modeling",
+          "description": "Water resource management, flood risk assessment, groundwater analysis"
+        },
+        "change": {
+          "title": "NCEC Compliance",
+          "description": "Environmental impact assessments, regulatory compliance, permitting support"
+        }
+      }
+    },
+    "recognition": {
+      "title": "Environmental Excellence Recognition",
+      "subtitle": "NCEC-accredited and recognized for scientific excellence in environmental consultancy",
+      "media": "Accredited By"
+    },
+    "leadership": {
+      "title": "Expert Team",
+      "subtitle": "Meet our team of environmental scientists and engineers dedicated to environmental protection"
+    },
+    "methodology": {
+      "title": "Our Scientific Methodology",
+      "subtitle": "NCEC-compliant assessment framework ensuring accuracy and regulatory compliance",
+      "process": "Assessment Process",
+      "factors": "Key Success Factors"
+    },
+    "testimonials": {
+      "title": "Client Testimonials",
+      "subtitle": "Hear from organizations that achieved environmental compliance with our expertise"
+    },
+    "cta": {
+      "title": "Ready to Start Your Environmental Assessment?",
+      "subtitle": "Join leading organizations that trust Namthaja for NCEC-compliant environmental solutions.",
+      "primary": "Schedule a Consultation",
+      "secondary": "View Our Projects"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Start Your",
+      "titleHighlight": "Environmental Assessment",
+      "subtitle": "Contact Namthaja for NCEC-accredited environmental consultancy. From initial assessments to comprehensive modeling studies, we're here to ensure your project's environmental compliance.",
+      "quickOptions": {
+        "call": {
+          "title": "Call Direct",
+          "description": "Immediate consultation",
+          "number": "+966 (0) XX XXX XXXX"
+        },
+        "book": {
+          "title": "Book Meeting",
+          "description": "Schedule assessment",
+          "action": "View Calendar"
+        },
+        "message": {
+          "title": "Send Message",
+          "description": "Project inquiry",
+          "action": "Start Here"
+        }
+      }
+    },
+    "engagement": {
+      "title": "Choose Your Engagement Level",
+      "subtitle": "Select the pathway that best matches your current needs and timeline",
+      "immediate": {
+        "title": "Immediate Consultation",
+        "description": "Need quick answers or facing an urgent challenge? Book a 30-minute strategy session with our experts.",
+        "features": [
+          "Same-day availability",
+          "Expert problem-solving",
+          "Actionable recommendations"
+        ],
+        "button": "Book Now - Free 30 Min Session"
+      },
+      "project": {
+        "title": "Detailed Project Inquiry",
+        "description": "Planning a comprehensive transformation? Share your project details for a customized proposal.",
+        "features": [
+          "Detailed project assessment",
+          "Custom proposal development",
+          "ROI projections included"
+        ],
+        "button": "Request Detailed Proposal"
+      },
+      "resources": {
+        "title": "Resource Access",
+        "description": "Explore our knowledge base and download valuable resources to kickstart your transformation.",
+        "features": [
+          "Industry insights & reports",
+          "Implementation frameworks",
+          "Follow-up consultation included"
+        ],
+        "button": "Access Resources"
+      },
+      "partnership": {
+        "title": "Partnership Discussion",
+        "description": "Interested in strategic partnerships, referral opportunities, or collaborative ventures?",
+        "features": [
+          "Strategic alliance opportunities",
+          "Referral program details",
+          "Collaboration frameworks"
+        ],
+        "button": "Discuss Partnership"
+      }
+    },
+    "booking": {
+      "title": "Schedule Your Strategy Session",
+      "subtitle": "Book a free 30-minute consultation with our experts. Real-time availability and instant confirmation.",
+      "calendar": {
+        "title": "Select Date & Time",
+        "availableTimes": "Available Times"
+      },
+      "form": {
+        "title": "Consultation Details",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email Address",
+        "phone": "Phone Number",
+        "company": "Company Name",
+        "challenge": "Primary Challenge/Goal",
+        "description": "Brief Description",
+        "sessionSummary": "Session Summary",
+        "dateTime": "Date & Time",
+        "duration": "Duration",
+        "format": "Format",
+        "cost": "Cost",
+        "submit": "Confirm Consultation Booking"
+      }
+    },
+    "team": {
+      "title": "Meet Your Consultation Team",
+      "subtitle": "Connect with our expert consultants who specialize in different areas of business transformation"
+    },
+    "form": {
+      "title": "Send Us a Detailed Message",
+      "subtitle": "Share your project details and we'll respond with a customized approach within 24 hours",
+      "fields": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email Address",
+        "phone": "Phone Number",
+        "company": "Company Name",
+        "companySize": "Company Size",
+        "serviceInterest": "Service Interest",
+        "timeline": "Project Timeline",
+        "budget": "Budget Range",
+        "description": "Project Description",
+        "privacy": "I agree to the Privacy Policy and consent to being contacted about this inquiry.",
+        "submit": "Send Message"
+      },
+      "directContact": "Direct Contact",
+      "nextSteps": "What Happens Next?",
+      "trust": "Your Information is Secure",
+      "address": "Address",
+      "addressLine1": "123 Business District",
+      "addressLine2": "New York, NY 10001",
+      "phone": "Phone",
+      "phoneNumber": "+1 (555) 012-3456",
+      "email": "Email",
+      "emailAddress": "hello@namthaja.com",
+      "hours": "Business Hours",
+      "hoursValue": "Mon-Fri 9AM-6PM EST"
+    },
+    "testimonials": {
+      "title": "What Clients Say About Our Consultations",
+      "subtitle": "Real feedback from business leaders who started their transformation journey with a consultation"
+    }
+  },
+  "resources": {
+    "hero": {
+      "title": "Environmental Knowledge &",
+      "titleHighlight": "Technical Resources",
+      "subtitle": "Access our library of environmental research, technical guides, and modeling resources. Stay informed about NCEC standards and environmental best practices.",
+      "searchPlaceholder": "Search environmental resources, guides, studies...",
+      "metrics": {
+        "resources": "Technical Resources",
+        "reports": "Research Papers",
+        "downloads": "Downloads",
+        "satisfaction": "Client Rating"
+      }
+    },
+    "categories": {
+      "all": "All Resources",
+      "reports": "Industry Reports",
+      "guides": "Implementation Guides",
+      "tools": "Interactive Tools",
+      "videos": "Video Content",
+      "webinars": "Webinars"
+    },
+    "featured": {
+      "title": "Featured Resources",
+      "badge": "FEATURED REPORT",
+      "reportTitle": "Digital Transformation Trends 2025: The Complete Industry Analysis",
+      "description": "Comprehensive 45-page analysis covering emerging technologies, implementation strategies, and ROI benchmarks across 12 industries. Based on survey data from 500+ executives.",
+      "pages": "45 pages",
+      "downloads": "2.3K downloads",
+      "action": "Download Free"
+    },
+    "quickTools": {
+      "roi": {
+        "title": "ROI Calculator",
+        "description": "Calculate potential returns"
+      },
+      "assessment": {
+        "title": "Readiness Assessment",
+        "description": "Evaluate your current state"
+      },
+      "template": {
+        "title": "Strategy Template",
+        "description": "Download planning framework"
+      }
+    },
+    "insights": {
+      "title": "Industry Insights & Analysis",
+      "subtitle": "Original research and trend analysis backed by data from industry leaders"
+    },
+    "recognition": {
+      "title": "Thought Leadership & Recognition",
+      "subtitle": "Industry recognition and speaking engagements that establish our authority"
+    },
+    "newsletter": {
+      "title": "Stay Ahead of Industry Trends",
+      "subtitle": "Get exclusive insights, early access to new resources, and industry analysis delivered to your inbox",
+      "placeholder": "Enter your email address",
+      "submit": "Subscribe Now",
+      "disclaimer": "Join 15,000+ industry professionals. Unsubscribe anytime.",
+      "metrics": {
+        "subscribers": "Subscribers",
+        "insights": "Insights",
+        "openRate": "Open Rate",
+        "spam": "Spam"
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Business?",
+      "subtitle": "Access our complete resource library and get personalized recommendations for your industry and challenges.",
+      "primary": "Schedule Free Consultation",
+      "secondary": "Explore Our Services"
+    }
+  },
+  "portfolio": {
+    "hero": {
+      "title": "Proven Results That",
+      "titleHighlight": "Transform Industries",
+      "subtitle": "Explore our portfolio of transformational business solutions. Every project tells a story of measurable impact, innovative thinking, and lasting partnerships.",
+      "metrics": {
+        "projects": "Projects Completed",
+        "roi": "Average ROI",
+        "satisfaction": "Client Satisfaction",
+        "value": "Value Generated"
+      }
+    },
+    "filters": {
+      "title": "Filter Case Studies",
+      "industry": {
+        "label": "Industry",
+        "all": "All Industries",
+        "manufacturing": "Manufacturing",
+        "technology": "Technology",
+        "healthcare": "Healthcare",
+        "finance": "Finance",
+        "retail": "Retail"
+      },
+      "service": {
+        "label": "Service Type",
+        "all": "All Services",
+        "strategy": "Strategic Planning",
+        "implementation": "Implementation",
+        "optimization": "Optimization",
+        "transformation": "Digital Transformation"
+      },
+      "size": {
+        "label": "Company Size",
+        "all": "All Sizes",
+        "startup": "Startup (1-50)",
+        "growth": "Growth (51-500)",
+        "enterprise": "Enterprise (500+)"
+      },
+      "complexity": {
+        "label": "Complexity",
+        "all": "All Levels",
+        "standard": "Standard",
+        "complex": "Complex",
+        "enterprise": "Enterprise-Scale"
+      },
+      "showing": "Showing",
+      "of": "of",
+      "caseStudies": "case studies",
+      "resetFilters": "Reset All Filters"
+    },
+    "featured": {
+      "badge": "Featured Success Story",
+      "title": "Manufacturing Giant's Digital Revolution",
+      "subtitle": "How we transformed a 50-year-old manufacturing company into an industry leader through comprehensive digital transformation",
+      "industry": "MANUFACTURING • ENTERPRISE • DIGITAL TRANSFORMATION",
+      "subtitle2": "Legacy to Leader: Complete Operational Overhaul",
+      "challenge": "The Challenge",
+      "challengeText": "Declining market share, outdated processes, and resistance to change threatened this 50-year manufacturing legacy. Manual operations and disconnected systems created inefficiencies costing millions annually.",
+      "approach": "Our Approach",
+      "approachItems": [
+        "Comprehensive digital infrastructure overhaul",
+        "AI-powered predictive maintenance system",
+        "Employee training and change management",
+        "Real-time analytics and reporting dashboard"
+      ],
+      "results": {
+        "roi": "340%",
+        "roiLabel": "ROI Increase",
+        "costReduction": "65%",
+        "costReductionLabel": "Cost Reduction",
+        "timeline": "8 Months",
+        "timelineLabel": "Implementation",
+        "adoption": "95%",
+        "adoptionLabel": "Employee Adoption"
+      },
+      "testimonial": "Namthaja didn't just modernize our operations—they transformed our entire environmental compliance approach. The results exceeded our wildest expectations.",
+      "testimonialAuthor": "Sarah Chen, CEO, Industrial Dynamics Corp",
+      "viewCase": "View Full Case Study",
+      "transformationTimeline": "Transformation Timeline",
+      "adoptionRate": "95% adoption rate"
+    },
+    "caseStudies": {
+      "title": "Client Success Stories",
+      "subtitle": "Every project represents a unique challenge solved through innovative thinking and proven methodology",
+      "viewCaseStudy": "View Case Study →",
+      "loadMore": "Load More Case Studies"
+    },
+    "results": {
+      "title": "Results That Matter",
+      "subtitle": "Aggregated metrics across all our projects demonstrate consistent, measurable impact",
+      "roiImprovement": {
+        "value": "285%",
+        "label": "Average ROI Improvement",
+        "subtext": "Across all projects"
+      },
+      "averageTimeline": {
+        "value": "6.2",
+        "label": "Months Average Timeline",
+        "subtext": "30% faster than industry"
+      },
+      "clientSatisfaction": {
+        "value": "98%",
+        "label": "Client Satisfaction Rate",
+        "subtext": "Industry leading"
+      },
+      "partnershipRate": {
+        "value": "92%",
+        "label": "Long-term Partnership Rate",
+        "subtext": "5+ year relationships"
+      },
+      "relationshipEvolution": "Client Relationship Evolution",
+      "year1": {
+        "title": "Year 1: Foundation",
+        "description": "Initial project delivery and relationship building",
+        "successRate": "95% project success rate"
+      },
+      "year2to3": {
+        "title": "Years 2-3: Expansion",
+        "description": "Additional projects and strategic consulting",
+        "expansionRate": "85% clients expand engagement"
+      },
+      "year5plus": {
+        "title": "Year 5+: Partnership",
+        "description": "Long-term strategic partnership and innovation",
+        "partnershipRate": "92% become long-term partners"
+      }
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "subtitle": "Authentic feedback from leaders who've experienced transformational results",
+      "client1": {
+        "name": "أحمد محمد العتيبي",
+        "title": "الرئيس التنفيذي، شركة البتروكيماويات السعودية",
+        "quote": "Namthaja ساعدتنا في تحويل عملياتنا الصناعية التقليدية إلى منصة بيئية متطورة. النتائج تتحدث عن نفسها - 97% دقة في النمذجة في أقل من عام."
+      },
+      "client2": {
+        "name": "فاطمة عبدالله القحطاني",
+        "title": "المدير التنفيذي، مجموعة التقنية السعودية",
+        "quote": "الرؤية الاستراتيجية لـ Namthaja ساعدتنا على التوسع من 50 موظف إلى 500 موظف في 18 شهر فقط. شراكة استثنائية حقاً."
+      },
+      "client3": {
+        "name": "د. خالد سعد الشمري",
+        "title": "مدير العمليات، شبكة المستشفيات السعودية",
+        "quote": "التكامل الرقمي عبر 25 مستشفى في المملكة حسّن رضا المرضى بنسبة 45%. تنفيذ متميز ومهنية عالية."
+      }
+    },
+    "cta": {
+      "title": "Ready to Create Your Success Story?",
+      "subtitle": "Join the companies that have transformed their operations and achieved measurable results with our proven methodology.",
+      "startTransformation": "Start Your Transformation",
+      "exploreServices": "Explore Our Services"
+    }
+  },
+  "culture": {
+    "hero": {
+      "title": "Environmental Excellence & Values",
+      "subtitle": "Discover the scientific principles and environmental values that guide our work. We believe environmental protection requires dedication to scientific excellence and regulatory compliance.",
+      "metrics": {
+        "experts": "Environmental Experts",
+        "years": "Years Experience",
+        "assessments": "Environmental Assessments",
+        "accredited": "NCEC Accredited"
+      }
+    },
+    "values": {
+      "title": "Core Values That Drive Success",
+      "subtitle": "The principles that guide every decision and action in our organization",
+      "excellence": {
+        "title": "Excellence",
+        "description": "We strive for the highest quality in every detail. We embrace modern methodologies and continuous improvement to ensure every project meets and exceeds global benchmarks.",
+        "howWePractice": "How We Practice Excellence:",
+        "qualityAssurance": "Rigorous quality assurance protocols at every stage",
+        "standards": "Adherence to international and local standards",
+        "development": "Continuous professional development for our team"
+      },
+      "integrity": {
+        "title": "Integrity",
+        "description": "We operate with complete transparency, honesty, and ethical responsibility in all our dealings. Our word is our bond, fostering trust with every stakeholder.",
+        "commitments": "Our Integrity Commitments:",
+        "transparency": "Complete transparency in all project communications",
+        "ethical": "Ethical business practices aligned with Islamic values",
+        "trust": "Trust-based relationships with all partners"
+      },
+      "clientFocus": {
+        "title": "Client Focus",
+        "description": "We are defined by a partnership approach, placing the client's vision and needs at the center of our strategy and execution. Your success is the measure of our own.",
+        "approach": "Our Client-First Approach:",
+        "contact": "Dedicated single point of contact for seamless communication",
+        "customized": "Customized solutions tailored to unique requirements",
+        "support": "Post-completion support and long-term partnerships"
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We foster a culture of creativity, continuously seeking and implementing groundbreaking solutions to solve complex challenges efficiently and sustainably.",
+        "action": "Innovation in Action:",
+        "technologies": "Adoption of cutting-edge technologies and methodologies",
+        "problemSolving": "Creative problem-solving aligned with Vision 2030",
+        "implementation": "Sustainable and efficient solution implementation"
+      }
+    },
+    "vision2030": {
+      "title": "Aligned with Vision 2030",
+      "subtitle": "Our values and operations are fully aligned with the Kingdom's Vision 2030, contributing to economic diversification, quality of life improvements, and positioning Saudi Arabia as a global investment powerhouse.",
+      "localDevelopment": "Local Team Development",
+      "projects": "Projects Supporting Vision 2030",
+      "retention": "Client Retention Rate"
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "subtitle": "Real feedback from partners who have experienced our values in action",
+      "testimonial1": "Choosing NAMTHAJA was the best decision for our project. Their expertise and adherence to deadlines were unparalleled. They truly embody the meaning of excellence.",
+      "testimonial2": "NAMTHAJA's integrity and commitment to ethical practices made them our preferred partner for all major projects. They truly understand the meaning of integrity in business.",
+      "author1": "Abdullah Al-Khalidi",
+      "author2": "Fahad Al-Mutairi",
+      "title1": "Project Director, Major Construction Company",
+      "title2": "Director, Government Initiative"
+    },
+    "cta": {
+      "title": "Join Our Mission",
+      "subtitle": "Be part of a team that's transforming businesses and making a positive impact.",
+      "contact": "Contact Us",
+      "learnMore": "Learn More About Us"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Discover Your Perfect",
+      "titleHighlight": "Environmental Solution",
+      "subtitle": "Our interactive capability explorer helps you find the exact environmental services that align with your sustainability challenges and green objectives."
+    },
+    "capabilityMatching": {
+      "title": "Find Your Environmental Solution",
+      "subtitle": "Answer a few questions to get personalized environmental service recommendations",
+      "industry": {
+        "label": "Your Industry",
+        "placeholder": "Select Industry",
+        "options": {
+          "agriculture": "Sustainable Agriculture",
+          "renewable": "Renewable Energy",
+          "waste": "Waste Management",
+          "water": "Water Management",
+          "conservation": "Environmental Conservation",
+          "construction": "Green Construction"
+        }
+      },
+      "challenge": {
+        "label": "Primary Challenge",
+        "placeholder": "Select Challenge",
+        "options": {
+          "carbon": "Carbon Footprint Reduction",
+          "efficiency": "Environmental Efficiency",
+          "sustainability": "Sustainability Goals",
+          "pollution": "Pollution Control",
+          "conservation": "Resource Conservation",
+          "innovation": "Green Innovation"
+        }
+      },
+      "outcome": {
+        "label": "Desired Outcome",
+        "placeholder": "Select Outcome",
+        "options": {
+          "impact": "Positive Environmental Impact",
+          "costs": "Reduce Environmental Costs",
+          "efficiency": "Improve Efficiency",
+          "compliance": "Environmental Compliance",
+          "reputation": "Green Reputation",
+          "sustainability": "Long-term Sustainability"
+        }
+      },
+      "findSolutions": "Find My Solutions",
+      "recommendations": {
+        "title": "Recommended Solutions"
+      }
+    },
+    "serviceUniverses": {
+      "title": "Our Environmental Service Universes",
+      "subtitle": "Three comprehensive environmental service areas designed to address every aspect of your sustainability transformation journey",
+      "strategy": {
+        "title": "Environmental Strategy Consulting",
+        "description": "Comprehensive environmental strategic planning and sustainability consulting to align your vision with green market opportunities.",
+        "services": [
+          "Environmental Strategy Development",
+          "Sustainability Analysis & Positioning",
+          "Environmental Risk Assessment",
+          "Green Transformation Strategy"
+        ],
+        "timeline": "3-6 Months",
+        "timelineLabel": "Typical Timeline",
+        "impact": "40-60%",
+        "impactLabel": "Environmental Impact",
+        "testimonial": "Their environmental strategic insights transformed our entire sustainability approach, resulting in 45% carbon reduction in 8 months.",
+        "testimonialAuthor": "Sustainable Agriculture CEO"
+      },
+      "implementation": {
+        "title": "Environmental Implementation Solutions",
+        "description": "End-to-end environmental implementation services that turn green strategic plans into operational reality with measurable sustainability results.",
+        "services": [
+          "Green Technology Implementation",
+          "Environmental Process Redesign",
+          "Sustainability Change Management",
+          "Green Training & Development"
+        ],
+        "timeline": "2-8 Months",
+        "timelineLabel": "Typical Timeline",
+        "impact": "30-50%",
+        "impactLabel": "Pollution Reduction",
+        "testimonial": "Seamless green implementation with 95% employee adoption rate and 35% environmental cost reduction achieved.",
+        "testimonialAuthor": "Renewable Energy CTO"
+      },
+      "optimization": {
+        "title": "Environmental Optimization & Growth",
+        "description": "Continuous environmental improvement and sustainable growth acceleration services that maximize green performance and unlock new eco-opportunities.",
+        "services": [
+          "Environmental Performance Analytics",
+          "Sustainability Growth Execution",
+          "Environmental Excellence",
+          "Green Innovation Management"
+        ],
+        "timeline": "Ongoing",
+        "timelineLabel": "Continuous Process",
+        "impact": "50-80%",
+        "impactLabel": "Sustainability Improvement",
+        "testimonial": "Continuous environmental optimization delivered 60% efficiency improvement and sustained green growth trajectory.",
+        "testimonialAuthor": "Environmental Director"
+      }
+    },
+    "roiCalculator": {
+      "title": "Environmental Impact Calculator",
+      "subtitle": "See the potential environmental impact of our services on your sustainability metrics",
+      "currentMetrics": "Current Environmental Metrics",
+      "energyConsumption": "Annual Energy Consumption (kWh)",
+      "operatingCosts": "Environmental Operating Costs ($)",
+      "investment": "Green Project Investment ($)",
+      "improvementRate": "Expected Environmental Improvement (%)",
+      "conservative": "Conservative (15%)",
+      "moderate": "Moderate (25%)",
+      "aggressive": "Aggressive (40%)",
+      "calculate": "Calculate Environmental Impact",
+      "projectedResults": "Projected Environmental Results",
+      "impactImprovement": "Environmental Impact Improvement",
+      "energySavings": "Energy Savings (kWh)",
+      "costSavings": "Environmental Cost Savings",
+      "paybackPeriod": "Green Payback Period"
+    },
+    "comparison": {
+      "title": "Environmental Service Comparison Matrix",
+      "subtitle": "Compare our environmental service offerings to find the perfect combination for your sustainability needs",
+      "serviceArea": "Service Area",
+      "timeline": "Timeline",
+      "investmentLevel": "Investment Level",
+      "environmentalImpact": "Environmental Impact",
+      "bestFor": "Best For",
+      "medium": "Medium",
+      "high": "High",
+      "low": "Low",
+      "sustainabilityPlanning": "Sustainability Planning",
+      "systemOverhauls": "Green System Overhauls",
+      "continuousImprovement": "Continuous Green Improvement"
+    },
+    "methodology": {
+      "title": "Our Proven Environmental Methodology",
+      "subtitle": "A systematic approach that ensures consistent environmental results across all sustainability engagements",
+      "discovery": {
+        "title": "Environmental Discovery",
+        "description": "Comprehensive analysis of current environmental state and sustainability objectives"
+      },
+      "strategy": {
+        "title": "Green Strategy",
+        "description": "Custom environmental solution design and sustainability roadmap development"
+      },
+      "execute": {
+        "title": "Green Execute",
+        "description": "Environmental implementation with continuous monitoring and adjustment"
+      },
+      "optimize": {
+        "title": "Environmental Optimize",
+        "description": "Environmental performance measurement and continuous sustainability improvement"
+      },
+      "scale": {
+        "title": "Sustainable Scale",
+        "description": "Green growth acceleration and sustainable expansion planning"
+      }
+    },
+    "consultationWidget": {
+      "message": "Ready to explore how our Environmental Strategy Consulting can transform your sustainability?",
+      "getStarted": "Get Started",
+      "dismiss": "Dismiss"
+    },
+    "cta": {
+      "title": "Ready to Transform Your Environmental Impact?",
+      "subtitle": "Let's discuss which environmental services align best with your sustainability goals and create a custom green solution roadmap.",
+      "scheduleConsultation": "Schedule Environmental Consultation",
+      "viewSuccessStories": "View Environmental Success Stories"
+    }
+  }
+}

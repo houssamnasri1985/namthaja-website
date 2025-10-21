@@ -1,0 +1,398 @@
+// Culture-specific styles
+.culture-hero {
+  position: relative;
+  overflow: hidden;
+  
+  .animated-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    
+    .pulse-circle {
+      position: absolute;
+      border-radius: 50%;
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      
+      &:nth-child(1) {
+        top: 5rem;
+        left: 2.5rem;
+        width: 8rem;
+        height: 8rem;
+        background-color: theme('colors.blue.600');
+      }
+      
+      &:nth-child(2) {
+        top: 10rem;
+        right: 5rem;
+        width: 6rem;
+        height: 6rem;
+        background-color: theme('colors.cyan.600');
+        animation-delay: 1s;
+      }
+      
+      &:nth-child(3) {
+        bottom: 5rem;
+        left: 25%;
+        width: 5rem;
+        height: 5rem;
+        background-color: theme('colors.indigo.600');
+        animation-delay: 2s;
+      }
+    }
+  }
+}
+
+// Values cards hover effects
+.values-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .value-icon {
+      transform: rotate(5deg) scale(1.1);
+    }
+  }
+  
+  .value-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Team member cards
+.team-member-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: scale(1.05);
+    
+    .member-image {
+      transform: scale(1.1);
+    }
+    
+    .member-details {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .member-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .member-details {
+    opacity: 0;
+    transform: translateY(1rem);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Methodology section enhancements
+.methodology-section {
+  .process-overlay {
+    background: linear-gradient(135deg, 
+      rgba(59, 130, 246, 0.9) 0%, 
+      rgba(37, 99, 235, 0.95) 100%);
+    backdrop-filter: blur(8px);
+  }
+  
+  .process-step {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: scale(1.1);
+      
+      .step-number {
+        background-color: theme('colors.white');
+        color: theme('colors.cyan.600');
+      }
+    }
+    
+    .step-number {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+}
+
+// Day in the life cards
+.daily-life-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+  }
+}
+
+// Philosophy section
+.philosophy-section {
+  .philosophy-point {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: translateX(0.5rem);
+      
+      .philosophy-icon {
+        transform: scale(1.1) rotate(5deg);
+      }
+    }
+    
+    .philosophy-icon {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+  
+  .philosophy-quote-overlay {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.95);
+  }
+}
+
+// Partnership stories
+.partnership-story {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .story-image {
+      transform: scale(1.05);
+    }
+  }
+  
+  .story-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .success-metrics {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+}
+
+// Diversity section
+.diversity-section {
+  .diversity-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    &:hover {
+      transform: translateY(-0.25rem);
+      background-color: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      
+      .diversity-icon {
+        transform: scale(1.1) rotate(5deg);
+      }
+    }
+    
+    .diversity-icon {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+}
+
+// CTA section enhancements
+.culture-cta-section {
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+      rgba(59, 130, 246, 0.1) 0%, 
+      transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 1;
+  }
+  
+  .cta-content {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+// Animation keyframes
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Animation classes
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 1s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .culture-hero {
+    .animated-bg .pulse-circle {
+      &:nth-child(1) {
+        width: 4rem;
+        height: 4rem;
+        top: 3rem;
+        left: 1rem;
+      }
+      
+      &:nth-child(2) {
+        width: 3rem;
+        height: 3rem;
+        top: 6rem;
+        right: 2rem;
+      }
+      
+      &:nth-child(3) {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 3rem;
+        left: 20%;
+      }
+    }
+  }
+  
+  .team-member-card {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .philosophy-section .philosophy-point {
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+// Loading states
+.loading-state {
+  opacity: 0.6;
+  pointer-events: none;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 2rem;
+    height: 2rem;
+    margin: -1rem 0 0 -1rem;
+    border: 2px solid theme('colors.blue.200');
+    border-top: 2px solid theme('colors.blue.600');
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+// Accessibility improvements
+@media (prefers-reduced-motion: reduce) {
+  .culture-hero .animated-bg .pulse-circle,
+  .values-card,
+  .team-member-card,
+  .daily-life-card,
+  .philosophy-point,
+  .partnership-story,
+  .diversity-card {
+    animation: none;
+    transition: none;
+  }
+  
+  .culture-cta-section::before {
+    animation: none;
+  }
+  
+  .animate-fade-in,
+  .animate-slide-up,
+  .animate-scale-in {
+    animation: none;
+  }
+}
+
+// Focus states for better accessibility
+.btn-primary:focus,
+.btn-secondary:focus {
+  outline: 2px solid theme('colors.blue.500');
+  outline-offset: 2px;
+}
+
+// High contrast mode support
+@media (prefers-contrast: high) {
+  .values-card,
+  .team-member-card,
+  .partnership-story {
+    border: 2px solid theme('colors.gray.300');
+  }
+  
+  .daily-life-card,
+  .diversity-card {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+  }
+}

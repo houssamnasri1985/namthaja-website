@@ -1,0 +1,462 @@
+// Contact-specific styles
+.contact-hero {
+  position: relative;
+  overflow: hidden;
+  
+  .animated-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    
+    .pulse-circle {
+      position: absolute;
+      border-radius: 50%;
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      
+      &:nth-child(1) {
+        top: 5rem;
+        left: 2.5rem;
+        width: 8rem;
+        height: 8rem;
+        background-color: theme('colors.blue.600');
+      }
+      
+      &:nth-child(2) {
+        top: 10rem;
+        right: 5rem;
+        width: 6rem;
+        height: 6rem;
+        background-color: theme('colors.cyan.600');
+        animation-delay: 1s;
+      }
+      
+      &:nth-child(3) {
+        bottom: 5rem;
+        left: 25%;
+        width: 5rem;
+        height: 5rem;
+        background-color: theme('colors.indigo.600');
+        animation-delay: 2s;
+      }
+    }
+  }
+}
+
+// Quick contact options
+.quick-contact-option {
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    
+    .contact-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .contact-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Engagement level cards
+.engagement-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .engagement-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .engagement-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Calendar widget
+.calendar-widget {
+  .calendar-day {
+    transition: all 0.2s ease-in-out;
+    
+    &:hover:not(.disabled) {
+      transform: scale(1.05);
+    }
+    
+    &.selected {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+  }
+  
+  .time-slot {
+    transition: all 0.2s ease-in-out;
+    
+    &:hover:not(.disabled) {
+      transform: scale(1.02);
+    }
+    
+    &.selected {
+      animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+  }
+}
+
+// Booking form
+.booking-form {
+  .form-field {
+    transition: all 0.3s ease-in-out;
+    
+    &:focus {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1);
+    }
+  }
+  
+  .session-summary {
+    background: linear-gradient(135deg, 
+      theme('colors.blue.50') 0%, 
+      theme('colors.cyan.50') 100%);
+    border: 1px solid theme('colors.blue.200');
+  }
+}
+
+// Team member cards
+.team-member-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    .member-image {
+      transform: scale(1.05);
+    }
+    
+    .member-border {
+      transform: scale(1.1);
+    }
+  }
+  
+  .member-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .member-border {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+// Contact form section
+.contact-form-section {
+  .contact-form {
+    .form-field {
+      transition: all 0.3s ease-in-out;
+      
+      &:focus {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1);
+      }
+    }
+    
+    .form-textarea {
+      transition: all 0.3s ease-in-out;
+      
+      &:focus {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1);
+      }
+    }
+  }
+  
+  .contact-info-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    &:hover {
+      transform: translateY(-0.25rem);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+  }
+  
+  .contact-icon {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    &:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .next-step {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: translateX(0.5rem);
+      
+      .step-number {
+        transform: scale(1.1);
+      }
+    }
+    
+    .step-number {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+  
+  .trust-signal {
+    transition: all 0.3s ease-in-out;
+    
+    &:hover {
+      transform: translateX(0.25rem);
+      
+      .trust-icon {
+        transform: scale(1.1);
+      }
+    }
+    
+    .trust-icon {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+}
+
+// Testimonial cards
+.testimonial-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    
+    .testimonial-image {
+      transform: scale(1.05);
+    }
+    
+    .testimonial-quote {
+      transform: scale(1.02);
+    }
+  }
+  
+  .testimonial-image {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .testimonial-quote {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .star-rating {
+    .star {
+      transition: all 0.2s ease-in-out;
+      
+      &:hover {
+        transform: scale(1.2);
+      }
+    }
+  }
+}
+
+// Form validation states
+.form-field {
+  &.invalid {
+    border-color: theme('colors.red.500');
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+  }
+  
+  &.valid {
+    border-color: theme('colors.green.500');
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+  }
+}
+
+// Loading states
+.loading-state {
+  opacity: 0.6;
+  pointer-events: none;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 2rem;
+    height: 2rem;
+    margin: -1rem 0 0 -1rem;
+    border: 2px solid theme('colors.blue.200');
+    border-top: 2px solid theme('colors.blue.600');
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+}
+
+// Animation keyframes
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Animation classes
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 1s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .contact-hero {
+    .animated-bg .pulse-circle {
+      &:nth-child(1) {
+        width: 4rem;
+        height: 4rem;
+        top: 3rem;
+        left: 1rem;
+      }
+      
+      &:nth-child(2) {
+        width: 3rem;
+        height: 3rem;
+        top: 6rem;
+        right: 2rem;
+      }
+      
+      &:nth-child(3) {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 3rem;
+        left: 20%;
+      }
+    }
+  }
+  
+  .quick-contact-option,
+  .engagement-card,
+  .team-member-card,
+  .testimonial-card {
+    &:hover {
+      transform: none;
+    }
+  }
+  
+  .calendar-widget {
+    .calendar-day,
+    .time-slot {
+      &:hover {
+        transform: none;
+      }
+    }
+  }
+  
+  .contact-form-section {
+    .next-step,
+    .trust-signal {
+      &:hover {
+        transform: none;
+      }
+    }
+  }
+}
+
+// Accessibility improvements
+@media (prefers-reduced-motion: reduce) {
+  .contact-hero .animated-bg .pulse-circle,
+  .quick-contact-option,
+  .engagement-card,
+  .team-member-card,
+  .testimonial-card,
+  .calendar-widget .calendar-day,
+  .calendar-widget .time-slot,
+  .contact-form-section .next-step,
+  .contact-form-section .trust-signal {
+    animation: none;
+    transition: none;
+  }
+  
+  .animate-fade-in,
+  .animate-slide-up,
+  .animate-scale-in {
+    animation: none;
+  }
+}
+
+// Focus states for better accessibility
+.btn-primary:focus,
+.btn-secondary:focus,
+.form-field:focus,
+.form-textarea:focus {
+  outline: 2px solid theme('colors.blue.500');
+  outline-offset: 2px;
+}
+
+// High contrast mode support
+@media (prefers-contrast: high) {
+  .quick-contact-option,
+  .engagement-card,
+  .team-member-card,
+  .testimonial-card,
+  .contact-info-card {
+    border: 2px solid theme('colors.gray.300');
+  }
+  
+  .calendar-widget {
+    border: 2px solid theme('colors.gray.400');
+  }
+  
+  .form-field,
+  .form-textarea {
+    border: 2px solid theme('colors.gray.400');
+  }
+}

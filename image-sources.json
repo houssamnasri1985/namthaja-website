@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "unsplash": {
+      "description": "High-quality stock photos from Unsplash",
+      "urls": [
+        "https://unsplash.com/s/photos/business",
+        "https://unsplash.com/s/photos/technology",
+        "https://unsplash.com/s/photos/office",
+        "https://unsplash.com/s/photos/team",
+        "https://unsplash.com/s/photos/meeting",
+        "https://unsplash.com/s/photos/consulting",
+        "https://unsplash.com/s/photos/arabic",
+        "https://unsplash.com/s/photos/middle-east"
+      ]
+    },
+    "pexels": {
+      "description": "Free stock photos from Pexels",
+      "urls": [
+        "https://www.pexels.com/search/business/",
+        "https://www.pexels.com/search/technology/",
+        "https://www.pexels.com/search/office/"
+      ]
+    },
+    "custom": {
+      "description": "Add your own URLs here",
+      "urls": []
+    }
+  },
+  "settings": {
+    "maxImagesPerSource": 20,
+    "delayBetweenDownloads": 1000,
+    "delayBetweenSources": 2000,
+    "imageQuality": "high",
+    "outputDirectory": "public/images"
+  }
+}
