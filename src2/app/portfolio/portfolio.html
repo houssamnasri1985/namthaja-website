@@ -1,0 +1,525 @@
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+  <!-- Animated Background Pattern -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-20 left-10 w-32 h-32 bg-blue-600 rounded-full animate-pulse"></div>
+    <div class="absolute top-40 right-20 w-24 h-24 bg-cyan-600 rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+    <div class="absolute bottom-20 left-1/4 w-20 h-20 bg-indigo-600 rounded-full animate-pulse" style="animation-delay: 2s;"></div>
+  </div>
+
+  <div class="container-custom section-padding py-20 lg:py-32">
+    <div class="text-center max-w-4xl mx-auto">
+      <h1 class="hero-title text-blue-600 mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        {{ 'portfolio.hero.title' | translate }}
+        <span class="text-gradient">{{ 'portfolio.hero.titleHighlight' | translate }}</span>
+      </h1>
+      <p class="text-xl text-gray-600 mb-8 leading-relaxed" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        {{ 'portfolio.hero.subtitle' | translate }}
+      </p>
+      
+      <!-- Results Overview -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 border border-gray-100 shadow-card">
+          <div class="text-3xl font-bold text-blue-600 mb-2">250+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.hero.metrics.projects' | translate }}</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 border border-gray-100 shadow-card">
+          <div class="text-3xl font-bold text-cyan-600 mb-2">340%</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.hero.metrics.roi' | translate }}</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 border border-gray-100 shadow-card">
+          <div class="text-3xl font-bold text-indigo-600 mb-2">98%</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.hero.metrics.satisfaction' | translate }}</div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 border border-gray-100 shadow-card">
+          <div class="text-3xl font-bold text-green-600 mb-2">$50M+</div>
+          <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.hero.metrics.value' | translate }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Filter Section -->
+<section class="section-padding bg-gray-50">
+  <div class="container-custom">
+    <div class="bg-white rounded-2xl p-8 shadow-card">
+      <h2 class="text-2xl font-bold text-blue-600 mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.filters.title' | translate }}</h2>
+      
+      <div class="grid md:grid-cols-4 gap-6">
+        <!-- Industry Filter -->
+        <div>
+          <label class="block text-sm font-semibold text-blue-600 mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.filters.industry.label' | translate }}</label>
+          <select class="input-field" [(ngModel)]="selectedIndustry" (change)="filterCaseStudies()">
+            <option value="all">{{ 'portfolio.filters.industry.all' | translate }}</option>
+            <option value="manufacturing">{{ 'portfolio.filters.industry.manufacturing' | translate }}</option>
+            <option value="technology">{{ 'portfolio.filters.industry.technology' | translate }}</option>
+            <option value="healthcare">{{ 'portfolio.filters.industry.healthcare' | translate }}</option>
+            <option value="finance">{{ 'portfolio.filters.industry.finance' | translate }}</option>
+            <option value="retail">{{ 'portfolio.filters.industry.retail' | translate }}</option>
+          </select>
+        </div>
+
+        <!-- Service Type Filter -->
+        <div>
+          <label class="block text-sm font-semibold text-blue-600 mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.filters.service.label' | translate }}</label>
+          <select class="input-field" [(ngModel)]="selectedService" (change)="filterCaseStudies()">
+            <option value="all">{{ 'portfolio.filters.service.all' | translate }}</option>
+            <option value="strategy">{{ 'portfolio.filters.service.strategy' | translate }}</option>
+            <option value="implementation">{{ 'portfolio.filters.service.implementation' | translate }}</option>
+            <option value="optimization">{{ 'portfolio.filters.service.optimization' | translate }}</option>
+            <option value="transformation">{{ 'portfolio.filters.service.transformation' | translate }}</option>
+          </select>
+        </div>
+
+        <!-- Company Size Filter -->
+        <div>
+          <label class="block text-sm font-semibold text-blue-600 mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.filters.size.label' | translate }}</label>
+          <select class="input-field" [(ngModel)]="selectedSize" (change)="filterCaseStudies()">
+            <option value="all">{{ 'portfolio.filters.size.all' | translate }}</option>
+            <option value="startup">{{ 'portfolio.filters.size.startup' | translate }}</option>
+            <option value="growth">{{ 'portfolio.filters.size.growth' | translate }}</option>
+            <option value="enterprise">{{ 'portfolio.filters.size.enterprise' | translate }}</option>
+          </select>
+        </div>
+
+        <!-- Challenge Complexity Filter -->
+        <div>
+          <label class="block text-sm font-semibold text-blue-600 mb-3" [attr.dir]="isRTL ? 'rtl' : 'ltr'">{{ 'portfolio.filters.complexity.label' | translate }}</label>
+          <select class="input-field" [(ngModel)]="selectedComplexity" (change)="filterCaseStudies()">
+            <option value="all">{{ 'portfolio.filters.complexity.all' | translate }}</option>
+            <option value="standard">{{ 'portfolio.filters.complexity.standard' | translate }}</option>
+            <option value="complex">{{ 'portfolio.filters.complexity.complex' | translate }}</option>
+            <option value="enterprise">{{ 'portfolio.filters.complexity.enterprise' | translate }}</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex justify-between items-center mt-6">
+        <div class="text-sm text-gray-600" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          {{ 'portfolio.filters.showing' | translate }} <span>{{ visibleCaseStudies.length }}</span> {{ 'portfolio.filters.of' | translate }} {{ caseStudies.length }}+ {{ 'portfolio.filters.caseStudies' | translate }}
+        </div>
+        <button class="text-cyan-600 font-semibold hover:text-cyan-700 transition-fast" (click)="resetFilters()" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+          {{ 'portfolio.filters.resetFilters' | translate }}
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Case Study -->
+<section class="section-padding">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <div class="inline-block bg-indigo-600 px-4 py-2 rounded-full text-sm font-semibold text-white mb-4">
+        Featured Success Story
+      </div>
+      <h2 class="section-title text-blue-600 mb-4">Manufacturing Giant's Digital Revolution</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        How we transformed a 50-year-old manufacturing company into an industry leader through comprehensive digital transformation
+      </p>
+    </div>
+
+    <div class="bg-gradient-to-r from-blue-600 to-blue-800 rounded-2xl overflow-hidden shadow-modal">
+      <div class="grid lg:grid-cols-2 gap-0">
+        <!-- Content Side -->
+        <div class="p-8 lg:p-12 text-white">
+          <div class="mb-6">
+            <div class="text-blue-200 text-sm font-semibold mb-2">MANUFACTURING • ENTERPRISE • DIGITAL TRANSFORMATION</div>
+            <h3 class="text-2xl font-bold mb-4">Legacy to Leader: Complete Operational Overhaul</h3>
+          </div>
+
+          <!-- Challenge -->
+          <div class="mb-8">
+            <h4 class="text-lg font-semibold text-cyan-400 mb-3">The Challenge</h4>
+            <p class="text-blue-100 leading-relaxed">
+              Declining market share, outdated processes, and resistance to change threatened this 50-year manufacturing legacy. Manual operations and disconnected systems created inefficiencies costing millions annually.
+            </p>
+          </div>
+
+          <!-- Solution -->
+          <div class="mb-8">
+            <h4 class="text-lg font-semibold text-cyan-400 mb-3">Our Approach</h4>
+            <ul class="space-y-2 text-blue-100">
+              <li class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <span>Comprehensive digital infrastructure overhaul</span>
+              </li>
+              <li class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <span>AI-powered predictive maintenance system</span>
+              </li>
+              <li class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <span>Employee training and change management</span>
+              </li>
+              <li class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                <span>Real-time analytics and reporting dashboard</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Results Grid -->
+          <div class="grid grid-cols-2 gap-6 mb-8">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-indigo-300 mb-2">340%</div>
+              <div class="text-blue-200 text-sm">ROI Increase</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-cyan-400 mb-2">65%</div>
+              <div class="text-blue-200 text-sm">Cost Reduction</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-indigo-300 mb-2">8 Months</div>
+              <div class="text-blue-200 text-sm">Implementation</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-cyan-400 mb-2">95%</div>
+              <div class="text-blue-200 text-sm">Employee Adoption</div>
+            </div>
+          </div>
+
+          <!-- Client Testimonial -->
+          <blockquote class="bg-blue-800/50 rounded-lg p-6 mb-6">
+            <p class="text-blue-100 mb-4 italic">
+              "Namthaja didn't just modernize our operations—they transformed our entire environmental compliance approach. The results exceeded our wildest expectations."
+            </p>
+            <cite class="text-cyan-400 font-semibold">- Sarah Chen, CEO, Industrial Dynamics Corp</cite>
+          </blockquote>
+
+          <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-fast">
+            View Full Case Study
+          </button>
+        </div>
+
+        <!-- Visual Side -->
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" 
+               alt="Modern manufacturing facility transformation" 
+               class="w-full h-full object-cover" 
+               loading="lazy" />
+          
+          <!-- Achievement Badge -->
+          <div class="absolute top-6 right-6 bg-green-600 text-white rounded-full p-4 shadow-modal">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+
+          <!-- Before/After Indicator -->
+          <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm rounded-lg p-4">
+            <div class="text-sm font-semibold text-blue-600 mb-1">Transformation Timeline</div>
+            <div class="text-xs text-gray-600">8 months • 95% adoption rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Studies Grid -->
+<section class="section-padding bg-gray-50">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <h2 class="section-title text-blue-600 mb-4">Client Success Stories</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Every project represents a unique challenge solved through innovative thinking and proven methodology
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Case Study Cards -->
+      <article *ngFor="let study of visibleCaseStudies" 
+               class="card group hover:shadow-modal transition-all duration-300 cursor-pointer"
+               (click)="openCaseStudy(study)">
+        <div class="mb-6 relative">
+          <img [src]="study.image" 
+               [alt]="study.title" 
+               class="w-full h-48 object-cover rounded-lg" 
+               loading="lazy" />
+          
+          <!-- Category Badge -->
+          <div class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold text-white"
+               [ngClass]="getCategoryBadgeClass(study.industry)">
+            {{ study.industry | titlecase }}
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <div class="text-xs text-gray-600 font-semibold mb-2">
+            {{ study.industry | uppercase }} • {{ study.size | uppercase }} • {{ study.service | uppercase }}
+          </div>
+          <h3 class="text-xl font-bold text-blue-600 mb-3 group-hover:text-cyan-600 transition-fast">
+            {{ study.title }}
+          </h3>
+          <p class="text-gray-600 mb-4">
+            {{ study.description }}
+          </p>
+        </div>
+
+        <!-- Results Preview -->
+        <div class="grid grid-cols-3 gap-4 mb-6">
+          <div class="text-center">
+            <div class="text-lg font-bold text-cyan-600">{{ study.results.roi }}</div>
+            <div class="text-xs text-gray-600">ROI</div>
+          </div>
+          <div class="text-center">
+            <div class="text-lg font-bold text-indigo-600">{{ study.results.timeline }}</div>
+            <div class="text-xs text-gray-600">Timeline</div>
+          </div>
+          <div class="text-center">
+            <div class="text-lg font-bold text-green-600">{{ study.results.satisfaction }}</div>
+            <div class="text-xs text-gray-600">Satisfaction</div>
+          </div>
+        </div>
+
+        <!-- Client Quote -->
+        <blockquote class="rounded-lg p-4 mb-4" [ngClass]="getQuoteBgClass(study.industry)">
+          <p class="text-sm italic text-gray-600 mb-2">
+            "{{ study.testimonial.quote }}"
+          </p>
+          <cite class="text-xs font-semibold" [ngClass]="getQuoteCiteClass(study.industry)">
+            - {{ study.testimonial.author }}
+          </cite>
+        </blockquote>
+
+        <div class="flex justify-between items-center">
+          <span class="text-cyan-600 font-semibold text-sm">View Case Study →</span>
+          <div class="flex space-x-2">
+            <span class="w-2 h-2 bg-cyan-600 rounded-full"></span>
+            <span class="w-2 h-2 bg-indigo-600 rounded-full"></span>
+            <span class="w-2 h-2 bg-green-600 rounded-full"></span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Load More Button -->
+    <div class="text-center mt-12">
+      <button class="btn-secondary" (click)="loadMoreCaseStudies()">
+        Load More Case Studies
+        <svg class="inline-block w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Results That Matter Section -->
+<section class="section-padding">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <h2 class="section-title text-blue-600 mb-4">Results That Matter</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Aggregated metrics across all our projects demonstrate consistent, measurable impact
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+      <div class="card text-center group hover:scale-105 transition-all duration-300">
+        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+          <svg class="w-8 h-8 text-blue-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+          </svg>
+        </div>
+        <div class="text-3xl font-bold text-blue-600 mb-2">285%</div>
+        <div class="text-sm text-gray-600 mb-2">Average ROI Improvement</div>
+        <div class="text-xs text-green-600">Across all projects</div>
+      </div>
+
+      <div class="card text-center group hover:scale-105 transition-all duration-300">
+        <div class="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-cyan-600 group-hover:text-white transition-all duration-300">
+          <svg class="w-8 h-8 text-cyan-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div class="text-3xl font-bold text-blue-600 mb-2">6.2</div>
+        <div class="text-sm text-gray-600 mb-2">Months Average Timeline</div>
+        <div class="text-xs text-green-600">30% faster than industry</div>
+      </div>
+
+      <div class="card text-center group hover:scale-105 transition-all duration-300">
+        <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+          <svg class="w-8 h-8 text-indigo-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div class="text-3xl font-bold text-blue-600 mb-2">98%</div>
+        <div class="text-sm text-gray-600 mb-2">Client Satisfaction Rate</div>
+        <div class="text-xs text-green-600">Industry leading</div>
+      </div>
+
+      <div class="card text-center group hover:scale-105 transition-all duration-300">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-green-600 group-hover:text-white transition-all duration-300">
+          <svg class="w-8 h-8 text-green-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+        </div>
+        <div class="text-3xl font-bold text-blue-600 mb-2">92%</div>
+        <div class="text-sm text-gray-600 mb-2">Long-term Partnership Rate</div>
+        <div class="text-xs text-green-600">5+ year relationships</div>
+      </div>
+    </div>
+
+    <!-- Interactive Timeline -->
+    <div class="bg-gradient-to-r from-blue-50 to-cyan-50 rounded-2xl p-8">
+      <h3 class="text-2xl font-bold text-blue-600 mb-8 text-center">Client Relationship Evolution</h3>
+      
+      <div class="relative">
+        <!-- Timeline Line -->
+        <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-blue-600 to-cyan-600 rounded-full"></div>
+        
+        <!-- Timeline Items -->
+        <div class="space-y-12">
+          <!-- Year 1 -->
+          <div class="flex items-center">
+            <div class="w-1/2 pr-8 text-right">
+              <div class="bg-white rounded-lg p-4 shadow-card">
+                <div class="text-sm font-semibold text-blue-600 mb-2">Year 1: Foundation</div>
+                <div class="text-sm text-gray-600">Initial project delivery and relationship building</div>
+                <div class="text-xs text-green-600 mt-2">95% project success rate</div>
+              </div>
+            </div>
+            <div class="w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow-card flex items-center justify-center z-10">
+              <span class="text-white text-xs font-bold">1</span>
+            </div>
+            <div class="w-1/2 pl-8"></div>
+          </div>
+
+          <!-- Year 2-3 -->
+          <div class="flex items-center">
+            <div class="w-1/2 pr-8"></div>
+            <div class="w-8 h-8 bg-cyan-600 rounded-full border-4 border-white shadow-card flex items-center justify-center z-10">
+              <span class="text-white text-xs font-bold">2-3</span>
+            </div>
+            <div class="w-1/2 pl-8">
+              <div class="bg-white rounded-lg p-4 shadow-card">
+                <div class="text-sm font-semibold text-blue-600 mb-2">Years 2-3: Expansion</div>
+                <div class="text-sm text-gray-600">Additional projects and strategic consulting</div>
+                <div class="text-xs text-green-600 mt-2">85% clients expand engagement</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Year 5+ -->
+          <div class="flex items-center">
+            <div class="w-1/2 pr-8 text-right">
+              <div class="bg-white rounded-lg p-4 shadow-card">
+                <div class="text-sm font-semibold text-blue-600 mb-2">Year 5+: Partnership</div>
+                <div class="text-sm text-gray-600">Long-term strategic partnership and innovation</div>
+                <div class="text-xs text-green-600 mt-2">92% become long-term partners</div>
+              </div>
+            </div>
+            <div class="w-8 h-8 bg-indigo-600 rounded-full border-4 border-white shadow-card flex items-center justify-center z-10">
+              <span class="text-white text-xs font-bold">5+</span>
+            </div>
+            <div class="w-1/2 pl-8"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client Testimonials -->
+<section class="section-padding bg-gray-50">
+  <div class="container-custom">
+    <div class="text-center mb-16">
+      <h2 class="section-title text-blue-600 mb-4">What Our Clients Say</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Authentic feedback from leaders who've experienced transformational results
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Testimonial 1 -->
+      <div class="card">
+        <div class="flex items-center mb-4">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" 
+               alt="Client testimonial" 
+               class="w-12 h-12 rounded-full object-cover mr-4" 
+               loading="lazy" />
+          <div>
+            <div class="font-semibold text-blue-600">أحمد محمد العتيبي</div>
+            <div class="text-sm text-gray-600">الرئيس التنفيذي، شركة البتروكيماويات السعودية</div>
+          </div>
+        </div>
+        <blockquote class="text-gray-700 mb-4 italic">
+          "Namthaja ساعدتنا في تحويل عملياتنا الصناعية التقليدية إلى منصة بيئية متطورة. النتائج تتحدث عن نفسها - 97% دقة في النمذجة في أقل من عام."
+        </blockquote>
+        <div class="flex text-indigo-600">
+          <svg *ngFor="let star of [1,2,3,4,5]" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="card">
+        <div class="flex items-center mb-4">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" 
+               alt="Client testimonial" 
+               class="w-12 h-12 rounded-full object-cover mr-4" 
+               loading="lazy" />
+          <div>
+            <div class="font-semibold text-blue-600">فاطمة عبدالله القحطاني</div>
+            <div class="text-sm text-gray-600">المدير التنفيذي، مجموعة التقنية السعودية</div>
+          </div>
+        </div>
+        <blockquote class="text-gray-700 mb-4 italic">
+          "الرؤية الاستراتيجية لـ Namthaja ساعدتنا على التوسع من 50 موظف إلى 500 موظف في 18 شهر فقط. شراكة استثنائية حقاً."
+        </blockquote>
+        <div class="flex text-indigo-600">
+          <svg *ngFor="let star of [1,2,3,4,5]" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="card">
+        <div class="flex items-center mb-4">
+          <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" 
+               alt="Client testimonial" 
+               class="w-12 h-12 rounded-full object-cover mr-4" 
+               loading="lazy" />
+          <div>
+            <div class="font-semibold text-blue-600">د. خالد سعد الشمري</div>
+            <div class="text-sm text-gray-600">مدير العمليات، شبكة المستشفيات السعودية</div>
+          </div>
+        </div>
+        <blockquote class="text-gray-700 mb-4 italic">
+          "التكامل الرقمي عبر 25 مستشفى في المملكة حسّن رضا المرضى بنسبة 45%. تنفيذ متميز ومهنية عالية."
+        </blockquote>
+        <div class="flex text-indigo-600">
+          <svg *ngFor="let star of [1,2,3,4,5]" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section-padding bg-gradient-to-br from-cyan-600 to-cyan-700 text-white">
+  <div class="container-custom text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+      {{ 'portfolio.cta.title' | translate }}
+    </h2>
+    <p class="text-xl text-cyan-100 mb-8 max-w-2xl mx-auto" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+      {{ 'portfolio.cta.subtitle' | translate }}
+    </p>
+    
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a routerLink="/contact" class="bg-white text-cyan-600 px-8 py-4 rounded-lg font-semibold hover:bg-cyan-50 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        {{ 'portfolio.cta.startTransformation' | translate }}
+      </a>
+      <a routerLink="/services" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-cyan-600 transition-fast" [attr.dir]="isRTL ? 'rtl' : 'ltr'">
+        {{ 'portfolio.cta.exploreServices' | translate }}
+      </a>
+    </div>
+  </div>
+</section>

@@ -50,7 +50,7 @@ export class Resources implements OnInit {
   // Language support
   isRTL: boolean = false;
   translationsLoaded: boolean = false;
-  
+
   // Search and filtering
   searchTerm: string = '';
   selectedCategory: string = 'all';
@@ -99,7 +99,7 @@ export class Resources implements OnInit {
       title: 'The AI Revolution: Enterprise Adoption Patterns',
       description: 'Comprehensive analysis of AI implementation across Fortune 500 companies, including success metrics and common pitfalls.',
       category: 'reports',
-      image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+      image: 'https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
       pages: '32 pages',
       downloads: '1.8K downloads'
     },
@@ -126,7 +126,7 @@ export class Resources implements OnInit {
       title: 'Client Success Stories: Behind the Scenes',
       description: 'Exclusive video interviews with clients sharing their transformation journey, challenges overcome, and results achieved.',
       category: 'videos',
-      image: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
       pages: '5 episodes',
       downloads: '8.5K views'
     },
@@ -135,7 +135,7 @@ export class Resources implements OnInit {
       title: 'Future-Proofing Your Business: 2025 Strategies',
       description: 'Join our CEO and industry experts for an exclusive discussion on emerging trends and strategic planning for the year ahead.',
       category: 'webinars',
-      image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
+      image: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
       pages: 'Jan 25, 2025',
       downloads: '245 registered'
     },
@@ -193,7 +193,7 @@ export class Resources implements OnInit {
         this.isRTL = this.languageService.isRTL();
       }
     });
-    
+
     this.languageService.currentLanguage$.subscribe(() => {
       this.isRTL = this.languageService.isRTL();
     });
@@ -203,10 +203,10 @@ export class Resources implements OnInit {
   filterResources(): void {
     this.visibleResources = this.resources.filter(resource => {
       const categoryMatch = this.selectedCategory === 'all' || resource.category === this.selectedCategory;
-      const searchMatch = !this.searchTerm || 
+      const searchMatch = !this.searchTerm ||
         resource.title.toLowerCase().includes(this.searchTerm.toLowerCase()) ||
         resource.description.toLowerCase().includes(this.searchTerm.toLowerCase());
-      
+
       return categoryMatch && searchMatch;
     });
   }

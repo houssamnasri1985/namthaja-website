@@ -1,0 +1,585 @@
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-secondary-50">
+    <!-- Animated Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-20 left-10 w-32 h-32 bg-primary rounded-full animate-pulse"></div>
+        <div class="absolute top-40 right-20 w-24 h-24 bg-secondary rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+        <div class="absolute bottom-20 left-1/4 w-20 h-20 bg-accent rounded-full animate-pulse" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-40 right-1/3 w-16 h-16 bg-primary rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
+    </div>
+
+    <div class="container-custom section-padding py-20">
+        <div class="text-center max-w-4xl mx-auto">
+            <h1 class="hero-title text-primary mb-6">
+                اكتشف الحلول البيئية 
+                <span class="text-gradient">المثالية لمشروعك</span>
+            </h1>
+            <p class="text-xl text-text-secondary mb-8 leading-relaxed">
+                منصة تفاعلية تساعدك في العثور على الحلول البيئية المناسبة التي تتماشى مع تحدياتك وأهداف الاستدامة.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Capability Matching Tool -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-primary mb-4">ابحث عن الحل البيئي المناسب</h2>
+                <p class="text-lg text-text-secondary">أجب على بعض الأسئلة للحصول على توصيات مخصصة للحلول البيئية</p>
+            </div>
+
+            <div class="card bg-gradient-to-r from-primary-50 to-secondary-50 border-2 border-primary-200">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Industry Selection -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3">قطاع المشروع</label>
+                        <select class="input-field" id="industry-select">
+                            <option value>اختر القطاع</option>
+                            <option value="agriculture">الزراعة المستدامة</option>
+                            <option value="renewable">الطاقة المتجددة</option>
+                            <option value="waste">إدارة النفايات</option>
+                            <option value="water">إدارة المياه</option>
+                            <option value="conservation">حماية البيئة</option>
+                            <option value="construction">البناء الأخضر</option>
+                        </select>
+                    </div>
+
+                    <!-- Challenge Type -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3">التحدي الرئيسي</label>
+                        <select class="input-field" id="challenge-select">
+                            <option value>اختر التحدي</option>
+                            <option value="carbon">تقليل البصمة الكربونية</option>
+                            <option value="efficiency">تحسين الكفاءة البيئية</option>
+                            <option value="sustainability">الاستدامة البيئية</option>
+                            <option value="pollution">مكافحة التلوث</option>
+                            <option value="conservation">حماية الموارد الطبيعية</option>
+                            <option value="innovation">الابتكار البيئي</option>
+                        </select>
+                    </div>
+
+                    <!-- Desired Outcome -->
+                    <div>
+                        <label class="block text-sm font-semibold text-primary mb-3">النتيجة المرجوة</label>
+                        <select class="input-field" id="outcome-select">
+                            <option value>اختر النتيجة</option>
+                            <option value="impact">تأثير بيئي إيجابي</option>
+                            <option value="costs">تقليل التكاليف البيئية</option>
+                            <option value="efficiency">تحسين الكفاءة</option>
+                            <option value="compliance">الامتثال للمعايير البيئية</option>
+                            <option value="reputation">تحسين السمعة البيئية</option>
+                            <option value="sustainability">الاستدامة طويلة المدى</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <button class="btn-primary" id="find-solutions-btn">
+                        ابحث عن الحلول البيئية
+                        <svg class="inline-block w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Recommendation Results -->
+                <div class="mt-8 hidden" id="recommendations">
+                    <div class="bg-white rounded-lg p-6 border border-border">
+                        <h3 class="text-lg font-semibold text-primary mb-4">الحلول المقترحة</h3>
+                        <div class="space-y-4" id="recommendation-list">
+                            <!-- Dynamic recommendations will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Universes -->
+<section class="section-padding bg-surface">
+    <div class="container-custom">
+        <div class="text-center mb-16">
+            <h2 class="section-title text-primary mb-4">مجالات خدماتنا البيئية</h2>
+            <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                ثلاثة مجالات شاملة من الخدمات البيئية مصممة لمعالجة كل جانب من جوانب رحلة التحول البيئي لمشروعك
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Environmental Strategy Consulting -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-primary-50 to-primary-100 border-primary-200" id="strategic-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">الاستشارات البيئية الاستراتيجية</h3>
+                    <p class="text-text-secondary mb-6">
+                        التخطيط الاستراتيجي الشامل والاستشارات البيئية لتحويل رؤيتك إلى فرص بيئية مستدامة.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تطوير الاستراتيجية البيئية</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تحليل الأثر البيئي</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تقييم المخاطر البيئية</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-primary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">استراتيجية الاستدامة</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-primary-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">3-6 أشهر</div>
+                                    <div class="text-xs text-text-secondary">المدة النموذجية</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">40-60%</div>
+                                    <div class="text-xs text-text-secondary">تحسين الأثر البيئي</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"الرؤى الاستراتيجية البيئية غيرت نهجنا بالكامل، مما أدى إلى تحسين الأثر البيئي بنسبة 45% في 8 أشهر."</p>
+                                <cite class="text-xs text-primary font-semibold">- مدير مشروع زراعي</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Environmental Implementation Solutions -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-secondary-50 to-secondary-100 border-secondary-200" id="implementation-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">حلول التنفيذ البيئي</h3>
+                    <p class="text-text-secondary mb-6">
+                        خدمات التنفيذ الشاملة التي تحول الخطط البيئية إلى واقع عملي مع نتائج قابلة للقياس.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تطبيق التقنيات الخضراء</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">إعادة تصميم العمليات البيئية</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">إدارة التغيير البيئي</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                            <span class="text-sm text-text-secondary">التدريب والتطوير البيئي</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-secondary-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">2-8 أشهر</div>
+                                    <div class="text-xs text-text-secondary">المدة النموذجية</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">30-50%</div>
+                                    <div class="text-xs text-text-secondary">تقليل التلوث</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"التنفيذ السلس مع معدل اعتماد الموظفين 95% وتحقيق تقليل التلوث بنسبة 35%."</p>
+                                <cite class="text-xs text-primary font-semibold">- مدير مشروع الطاقة المتجددة</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Environmental Monitoring & Optimization -->
+            <div class="group card hover:shadow-modal transition-all duration-300 cursor-pointer bg-gradient-to-br from-accent-50 to-accent-100 border-accent-200" id="optimization-universe">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-accent rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">المراقبة والتحسين البيئي</h3>
+                    <p class="text-text-secondary mb-6">
+                        خدمات التحسين المستمر والمراقبة البيئية التي تعظم الأداء البيئي وتفتح فرص جديدة للاستدامة.
+                    </p>
+
+                    <!-- Service List -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تحليلات الأداء البيئي</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">تنفيذ استراتيجية الاستدامة</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">التميز التشغيلي البيئي</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-left">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                            <span class="text-sm text-text-secondary">إدارة الابتكار البيئي</span>
+                        </div>
+                    </div>
+
+                    <!-- Expandable Content -->
+                    <div class="opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-96 transition-all duration-500">
+                        <div class="border-t border-accent-200 pt-6 mt-6">
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-primary">مستمر</div>
+                                    <div class="text-xs text-text-secondary">عملية مستمرة</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-lg font-bold text-success">50-80%</div>
+                                    <div class="text-xs text-text-secondary">تحسين الاستدامة</div>
+                                </div>
+                            </div>
+                            <blockquote class="bg-white p-4 rounded-lg">
+                                <p class="text-sm italic text-text-secondary">"التحسين المستمر حقق تحسين الكفاءة البيئية بنسبة 60% ومسار نمو مستدام."</p>
+                                <cite class="text-xs text-primary font-semibold">- مدير مشروع حماية البيئة</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive ROI Calculator -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-primary mb-4">حاسبة الأثر البيئي</h2>
+                <p class="text-lg text-text-secondary">شاهد التأثير المحتمل لخدماتنا على مؤشراتك البيئية</p>
+            </div>
+
+            <div class="card bg-gradient-to-r from-primary-50 to-secondary-50">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Input Section -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-primary mb-6">المؤشرات الحالية</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">استهلاك الطاقة السنوي (كيلوواط/ساعة)</label>
+                                <input type="number" class="input-field" id="current-revenue" placeholder="1000000" value="1000000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">تكاليف التشغيل البيئية ($)</label>
+                                <input type="number" class="input-field" id="current-costs" placeholder="600000" value="600000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">استثمار المشروع البيئي ($)</label>
+                                <input type="number" class="input-field" id="investment" placeholder="100000" value="100000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-primary mb-2">التحسين المتوقع (%)</label>
+                                <select class="input-field" id="improvement-rate">
+                                    <option value="15">محافظ (15%)</option>
+                                    <option value="25" selected>متوسط (25%)</option>
+                                    <option value="40">طموح (40%)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn-primary w-full mt-6" id="calculate-roi">احسب الأثر البيئي</button>
+                    </div>
+
+                    <!-- Results Section -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-primary mb-6">النتائج المتوقعة</h3>
+                        <div class="space-y-6" id="roi-results">
+                            <div class="bg-white rounded-lg p-4 border border-border">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-success mb-2" id="roi-percentage">250%</div>
+                                    <div class="text-sm text-text-secondary">تحسين الأثر البيئي</div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                    <div class="text-xl font-bold text-primary mb-1" id="revenue-increase">250K</div>
+                                    <div class="text-xs text-text-secondary">توفير الطاقة (كيلوواط/ساعة)</div>
+                                </div>
+                                <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                    <div class="text-xl font-bold text-secondary mb-1" id="cost-savings">150K</div>
+                                    <div class="text-xs text-text-secondary">توفير التكاليف البيئية</div>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 border border-border text-center">
+                                <div class="text-xl font-bold text-accent mb-1" id="payback-period">4.8 أشهر</div>
+                                <div class="text-xs text-text-secondary">فترة الاسترداد</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process Visualization -->
+<section class="section-padding bg-surface">
+    <div class="container-custom">
+        <div class="text-center mb-12">
+            <h2 class="section-title text-primary mb-4">منهجيتنا المثبتة في المشاريع البيئية</h2>
+            <p class="text-lg text-text-secondary">نهج منهجي يضمن نتائج متسقة عبر جميع المشاريع البيئية</p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-8">
+            <!-- Step 1 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">1</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">التقييم البيئي</h3>
+                <p class="text-sm text-text-secondary">تحليل شامل للحالة البيئية الحالية والأهداف</p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="hidden md:flex items-center justify-center">
+                <svg class="w-8 h-8 text-primary-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">2</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">التخطيط البيئي</h3>
+                <p class="text-sm text-text-secondary">تصميم الحلول البيئية المخصصة وتطوير خطة العمل</p>
+            </div>
+
+            <!-- Arrow -->
+            <div class="hidden md:flex items-center justify-center">
+                <svg class="w-8 h-8 text-primary-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">3</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">التنفيذ البيئي</h3>
+                <p class="text-sm text-text-secondary">التنفيذ مع المراقبة المستمرة والتعديل</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mt-12">
+            <!-- Step 4 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-success rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">4</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">التحسين البيئي</h3>
+                <p class="text-sm text-text-secondary">قياس الأداء البيئي والتحسين المستمر</p>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-primary-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">5</span>
+                </div>
+                <h3 class="font-semibold text-primary mb-2">التوسع المستدام</h3>
+                <p class="text-sm text-text-secondary">تسريع النمو المستدام والتخطيط للتوسع</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section-padding bg-gradient-to-br from-secondary to-secondary-700 text-white">
+    <div class="container-custom text-center">
+        <h2 class="text-3xl md:text-4xl font-headline font-bold mb-6">
+            مستعد لتحويل مشروعك إلى مشروع بيئي مستدام؟
+        </h2>
+        <p class="text-xl text-secondary-100 mb-8 max-w-2xl mx-auto">
+            دعنا نناقش الخدمات التي تتماشى بشكل أفضل مع أهدافك البيئية ونضع خطة عمل مخصصة.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a routerLink="/contact-us" class="bg-white text-secondary px-8 py-4 rounded-lg font-semibold hover:bg-secondary-50 transition-fast">
+                احجز استشارة بيئية
+            </a>
+            <a routerLink="/portfolio" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-secondary transition-fast">
+                شاهد قصص النجاح البيئية
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- JavaScript -->
+<script>
+    // Capability Matching Tool
+    document.getElementById('find-solutions-btn').addEventListener('click', function() {
+        const industry = document.getElementById('industry-select').value;
+        const challenge = document.getElementById('challenge-select').value;
+        const outcome = document.getElementById('outcome-select').value;
+
+        if (!industry || !challenge || !outcome) {
+            alert('يرجى ملء جميع الحقول للحصول على توصيات مخصصة.');
+            return;
+        }
+
+        const recommendations = generateRecommendations(industry, challenge, outcome);
+        displayRecommendations(recommendations);
+    });
+
+    function generateRecommendations(industry, challenge, outcome) {
+        const serviceMap = {
+            'agriculture': {
+                'efficiency': ['حلول التنفيذ البيئي', 'المراقبة والتحسين البيئي'],
+                'sustainability': ['الاستشارات البيئية الاستراتيجية', 'المراقبة والتحسين البيئي'],
+                'conservation': ['الاستشارات البيئية الاستراتيجية', 'حلول التنفيذ البيئي']
+            },
+            'renewable': {
+                'carbon': ['الاستشارات البيئية الاستراتيجية', 'حلول التنفيذ البيئي'],
+                'efficiency': ['حلول التنفيذ البيئي', 'المراقبة والتحسين البيئي'],
+                'innovation': ['الاستشارات البيئية الاستراتيجية', 'المراقبة والتحسين البيئي']
+            },
+            'waste': {
+                'pollution': ['حلول التنفيذ البيئي', 'المراقبة والتحسين البيئي'],
+                'efficiency': ['الاستشارات البيئية الاستراتيجية', 'حلول التنفيذ البيئي'],
+                'sustainability': ['الاستشارات البيئية الاستراتيجية', 'المراقبة والتحسين البيئي']
+            },
+            'default': ['الاستشارات البيئية الاستراتيجية', 'حلول التنفيذ البيئي', 'المراقبة والتحسين البيئي']
+        };
+
+        const industryServices = serviceMap[industry] || serviceMap['default'];
+        const challengeServices = industryServices[challenge] || serviceMap['default'];
+
+        return challengeServices.map(service => ({
+            name: service,
+            description: getServiceDescription(service),
+            timeline: getServiceTimeline(service),
+            roi: getServiceROI(service)
+        }));
+    }
+
+    function getServiceDescription(service) {
+        const descriptions = {
+            'الاستشارات البيئية الاستراتيجية': 'التخطيط الاستراتيجي الشامل والاستشارات البيئية لتحويل رؤيتك إلى فرص بيئية مستدامة',
+            'حلول التنفيذ البيئي': 'خدمات التنفيذ الشاملة التي تحول الخطط البيئية إلى واقع عملي مع نتائج قابلة للقياس',
+            'المراقبة والتحسين البيئي': 'خدمات التحسين المستمر والمراقبة البيئية التي تعظم الأداء البيئي وتفتح فرص جديدة للاستدامة'
+        };
+        return descriptions[service] || 'حل بيئي مخصص';
+    }
+
+    function getServiceTimeline(service) {
+        const timelines = {
+            'الاستشارات البيئية الاستراتيجية': '3-6 أشهر',
+            'حلول التنفيذ البيئي': '2-8 أشهر',
+            'المراقبة والتحسين البيئي': 'مستمر'
+        };
+        return timelines[service] || '3-6 أشهر';
+    }
+
+    function getServiceROI(service) {
+        const rois = {
+            'الاستشارات البيئية الاستراتيجية': '40-60%',
+            'حلول التنفيذ البيئي': '30-50%',
+            'المراقبة والتحسين البيئي': '50-80%'
+        };
+        return rois[service] || '40-60%';
+    }
+
+    function displayRecommendations(recommendations) {
+        const recommendationList = document.getElementById('recommendation-list');
+        const recommendationsSection = document.getElementById('recommendations');
+
+        recommendationList.innerHTML = '';
+        
+        recommendations.forEach(rec => {
+            const recElement = document.createElement('div');
+            recElement.className = 'bg-primary-50 rounded-lg p-4 border border-primary-200';
+                recElement.innerHTML = `
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="font-semibold text-primary">${rec.name}</h4>
+                        <span class="text-xs bg-success text-white px-2 py-1 rounded">${rec.roi} تحسين بيئي</span>
+                    </div>
+                    <p class="text-sm text-text-secondary mb-2">${rec.description}</p>
+                    <div class="text-xs text-text-secondary">المدة: ${rec.timeline}</div>
+                `;
+            recommendationList.appendChild(recElement);
+        });
+
+        recommendationsSection.classList.remove('hidden');
+    }
+
+    // ROI Calculator
+    document.getElementById('calculate-roi').addEventListener('click', function() {
+        const revenue = parseFloat(document.getElementById('current-revenue').value) || 0;
+        const costs = parseFloat(document.getElementById('current-costs').value) || 0;
+        const investment = parseFloat(document.getElementById('investment').value) || 0;
+        const improvementRate = parseFloat(document.getElementById('improvement-rate').value) || 25;
+
+        const revenueIncrease = revenue * (improvementRate / 100);
+        const costSavings = costs * (improvementRate / 200); // Half the improvement rate for cost savings
+        const totalBenefit = revenueIncrease + costSavings;
+        const roi = ((totalBenefit - investment) / investment) * 100;
+        const paybackPeriod = investment / (totalBenefit / 12);
+
+        document.getElementById('roi-percentage').textContent = Math.round(roi) + '%';
+        document.getElementById('revenue-increase').textContent = Math.round(revenueIncrease / 1000) + 'K';
+        document.getElementById('cost-savings').textContent = '$' + Math.round(costSavings / 1000) + 'K';
+        document.getElementById('payback-period').textContent = paybackPeriod.toFixed(1) + ' أشهر';
+    });
+
+    // Auto-calculate ROI on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        document.getElementById('calculate-roi').click();
+    });
+
+    // Add scroll-triggered animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate-fade-in');
+            }
+        });
+    }, observerOptions);
+
+    // Observe all cards and sections
+    document.querySelectorAll('.card, section').forEach(el => {
+        observer.observe(el);
+    });
+</script>

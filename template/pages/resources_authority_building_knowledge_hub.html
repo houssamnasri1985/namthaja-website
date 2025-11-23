@@ -77,7 +77,7 @@
                 <p class="text-xl text-text-secondary mb-8 leading-relaxed">
                     Access comprehensive insights, practical guides, and interactive tools that position your business for success. Our curated knowledge base delivers actionable intelligence from industry leaders.
                 </p>
-                
+
                 <!-- Search Bar -->
                 <div class="max-w-2xl mx-auto mb-12">
                     <div class="relative">
@@ -134,7 +134,7 @@
                     <div class="card group hover:shadow-modal transition-all duration-300 lg:col-span-2">
                         <div class="flex flex-col lg:flex-row gap-6">
                             <div class="lg:w-1/3">
-                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Digital transformation trends 2025" class="w-full h-48 lg:h-full object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Environmental consulting and digital transformation trends 2025" class="w-full h-48 lg:h-full object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
                             </div>
                             <div class="lg:w-2/3">
                                 <div class="inline-block bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold mb-4">
@@ -241,7 +241,7 @@
                 <!-- Insight 1 -->
                 <article class="card hover:shadow-card transition-all duration-300 resource-item" data-category="reports">
                     <div class="mb-4">
-                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="AI transformation in business" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Environmental AI transformation and data analysis" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
                     </div>
                     <div class="text-xs text-secondary font-semibold mb-2">INDUSTRY REPORT</div>
                     <h3 class="text-lg font-headline font-semibold text-primary mb-3">
@@ -521,7 +521,7 @@
                 <p class="text-xl text-text-secondary mb-8">
                     Get exclusive insights, early access to new resources, and industry analysis delivered to your inbox
                 </p>
-                
+
                 <div class="max-w-2xl mx-auto">
                     <form class="flex flex-col sm:flex-row gap-4">
                         <input type="email" placeholder="Enter your email address" class="input-field flex-1" required />
@@ -566,7 +566,7 @@
             <p class="text-xl text-secondary-100 mb-8 max-w-2xl mx-auto">
                 Access our complete resource library and get personalized recommendations for your industry and challenges.
             </p>
-            
+
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="contact_consultation_multi_channel_engagement.html" class="bg-white text-secondary px-8 py-4 rounded-lg font-semibold hover:bg-secondary-50 transition-fast">
                     Schedule Free Consultation
@@ -683,7 +683,7 @@
                 this.classList.add('active');
 
                 const filter = this.getAttribute('data-filter');
-                
+
                 resourceItems.forEach(item => {
                     if (filter === 'all' || item.getAttribute('data-category') === filter) {
                         item.style.display = 'block';
@@ -698,11 +698,11 @@
         // Search Functionality
         document.getElementById('resource-search').addEventListener('input', function(e) {
             const searchTerm = e.target.value.toLowerCase();
-            
+
             resourceItems.forEach(item => {
                 const title = item.querySelector('h3').textContent.toLowerCase();
                 const description = item.querySelector('p').textContent.toLowerCase();
-                
+
                 if (title.includes(searchTerm) || description.includes(searchTerm)) {
                     item.style.display = 'block';
                 } else {
@@ -721,7 +721,7 @@
                 </svg>
                 Loading...
             `;
-            
+
             setTimeout(() => {
                 this.innerHTML = 'All Resources Loaded';
                 this.disabled = true;

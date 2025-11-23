@@ -133,7 +133,7 @@ export class Homepage implements OnInit {
       title: 'Partnership Approach',
       description: 'We become an extension of your team, ensuring knowledge transfer and long-term success.',
       type: 'partnership',
-      image: 'https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+      image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
       features: [
         'Dedicated account management',
         '24/7 support availability',
@@ -189,7 +189,7 @@ export class Homepage implements OnInit {
       description: 'Your comprehensive guide to navigating digital transformation challenges and opportunities.',
       type: 'guide',
       badge: 'STRATEGY GUIDE',
-      image: 'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3',
       actionText: 'Download Guide'
     },
     {

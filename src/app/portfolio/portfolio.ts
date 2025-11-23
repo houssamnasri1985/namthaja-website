@@ -128,7 +128,7 @@ export class Portfolio implements OnInit {
       service: "strategy",
       size: "enterprise",
       complexity: "enterprise",
-      image: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
       results: {
         roi: "35%",
         timeline: "50%",
@@ -147,7 +147,7 @@ export class Portfolio implements OnInit {
       service: "implementation",
       size: "startup",
       complexity: "standard",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
+      image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
       results: {
         roi: "1200%",
         timeline: "18 Months",
